@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T19:22:56.929+09:00",
+  "fetched_at": "2026-12-03T02:14:18.021+09:00",
   "fred_ok_count": 9,
   "fred_total": 9,
   "gdelt_ok_count": 0,
@@ -756,13 +756,9 @@
     "FEDFUNDS": {
       "status": "ok",
       "value": 3.88,
-      "date": "2026-10-01",
+      "date": "2026-11-01",
       "error": null,
       "history": [
-        {
-          "date": "2024-05-01",
-          "value": 5.33
-        },
         {
           "date": "2024-06-01",
           "value": 5.33
@@ -878,19 +874,19 @@
         {
           "date": "2026-10-01",
           "value": 3.88
+        },
+        {
+          "date": "2026-11-01",
+          "value": 3.88
         }
       ]
     },
     "DGS10": {
       "status": "ok",
-      "value": 4.94,
-      "date": "2026-11-27",
+      "value": 4.93,
+      "date": "2026-11-30",
       "error": null,
       "history": [
-        {
-          "date": "2026-10-19",
-          "value": 5.15
-        },
         {
           "date": "2026-10-20",
           "value": 5.12
@@ -998,6 +994,10 @@
         {
           "date": "2026-11-27",
           "value": 4.94
+        },
+        {
+          "date": "2026-11-30",
+          "value": 4.93
         }
       ]
     },
@@ -1191,7 +1191,7 @@
       "status": "failed",
       "value": null,
       "date": null,
-      "error": "HTTP 429",
+      "error": "fetch failed",
       "article_count": 0,
       "articles": []
     }
