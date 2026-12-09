@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T16:24:28.366+09:00",
+  "fetched_at": "2026-12-09T15:24:19.072+09:00",
   "fred_ok_count": 9,
   "fred_total": 9,
   "gdelt_ok_count": 0,
@@ -7,46 +7,10 @@
   "fred": {
     "DEXJPUS": {
       "status": "ok",
-      "value": 159.28,
-      "date": "2026-11-23",
+      "value": 160.55,
+      "date": "2026-12-04",
       "error": null,
       "history": [
-        {
-          "date": "2026-10-13",
-          "value": 158.36
-        },
-        {
-          "date": "2026-10-14",
-          "value": 158.84
-        },
-        {
-          "date": "2026-10-15",
-          "value": 158.18
-        },
-        {
-          "date": "2026-10-16",
-          "value": 158
-        },
-        {
-          "date": "2026-10-19",
-          "value": 158.49
-        },
-        {
-          "date": "2026-10-20",
-          "value": 158.2
-        },
-        {
-          "date": "2026-10-21",
-          "value": 158.13
-        },
-        {
-          "date": "2026-10-22",
-          "value": 157.11
-        },
-        {
-          "date": "2026-10-23",
-          "value": 156.87
-        },
         {
           "date": "2026-10-26",
           "value": 157.58
@@ -126,6 +90,38 @@
         {
           "date": "2026-11-23",
           "value": 159.28
+        },
+        {
+          "date": "2026-11-24",
+          "value": 159.15
+        },
+        {
+          "date": "2026-11-25",
+          "value": 158.71
+        },
+        {
+          "date": "2026-11-27",
+          "value": 159.52
+        },
+        {
+          "date": "2026-11-30",
+          "value": 159.74
+        },
+        {
+          "date": "2026-12-01",
+          "value": 160.46
+        },
+        {
+          "date": "2026-12-02",
+          "value": 160.95
+        },
+        {
+          "date": "2026-12-03",
+          "value": 160.87
+        },
+        {
+          "date": "2026-12-04",
+          "value": 160.55
         }
       ]
     },
@@ -884,13 +880,9 @@
     "DGS10": {
       "status": "ok",
       "value": 5.01,
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "error": null,
       "history": [
-        {
-          "date": "2026-10-26",
-          "value": 5
-        },
         {
           "date": "2026-10-27",
           "value": 4.99
@@ -997,6 +989,10 @@
         },
         {
           "date": "2026-12-04",
+          "value": 5.01
+        },
+        {
+          "date": "2026-12-07",
           "value": 5.01
         }
       ]
@@ -1183,7 +1179,7 @@
       "status": "failed",
       "value": null,
       "date": null,
-      "error": "HTTP 429",
+      "error": "fetch failed",
       "article_count": 0,
       "articles": []
     },
@@ -1191,7 +1187,7 @@
       "status": "failed",
       "value": null,
       "date": null,
-      "error": "HTTP 429",
+      "error": "fetch failed",
       "article_count": 0,
       "articles": []
     }
