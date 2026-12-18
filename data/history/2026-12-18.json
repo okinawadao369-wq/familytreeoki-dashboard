@@ -1,0 +1,1500 @@
+{
+  "fetched_at": "2026-12-18T10:12:42.522+09:00",
+  "fred_ok_count": 9,
+  "fred_total": 9,
+  "gdelt_ok_count": 5,
+  "gdelt_total": 8,
+  "fred": {
+    "DEXJPUS": {
+      "status": "ok",
+      "value": 161.33,
+      "date": "2026-12-11",
+      "error": null,
+      "history": [
+        {
+          "date": "2026-11-02",
+          "value": 157.81
+        },
+        {
+          "date": "2026-11-03",
+          "value": 158.5
+        },
+        {
+          "date": "2026-11-04",
+          "value": 158.44
+        },
+        {
+          "date": "2026-11-05",
+          "value": 157.76
+        },
+        {
+          "date": "2026-11-06",
+          "value": 158.23
+        },
+        {
+          "date": "2026-11-09",
+          "value": 157.99
+        },
+        {
+          "date": "2026-11-10",
+          "value": 158.76
+        },
+        {
+          "date": "2026-11-12",
+          "value": 159.6
+        },
+        {
+          "date": "2026-11-13",
+          "value": 159.93
+        },
+        {
+          "date": "2026-11-16",
+          "value": 159.65
+        },
+        {
+          "date": "2026-11-17",
+          "value": 159.27
+        },
+        {
+          "date": "2026-11-18",
+          "value": 159.25
+        },
+        {
+          "date": "2026-11-19",
+          "value": 159.76
+        },
+        {
+          "date": "2026-11-20",
+          "value": 158.76
+        },
+        {
+          "date": "2026-11-23",
+          "value": 159.28
+        },
+        {
+          "date": "2026-11-24",
+          "value": 159.15
+        },
+        {
+          "date": "2026-11-25",
+          "value": 158.71
+        },
+        {
+          "date": "2026-11-27",
+          "value": 159.52
+        },
+        {
+          "date": "2026-11-30",
+          "value": 159.74
+        },
+        {
+          "date": "2026-12-01",
+          "value": 160.46
+        },
+        {
+          "date": "2026-12-02",
+          "value": 160.95
+        },
+        {
+          "date": "2026-12-03",
+          "value": 160.87
+        },
+        {
+          "date": "2026-12-04",
+          "value": 160.55
+        },
+        {
+          "date": "2026-12-07",
+          "value": 160.36
+        },
+        {
+          "date": "2026-12-08",
+          "value": 160.67
+        },
+        {
+          "date": "2026-12-09",
+          "value": 161.12
+        },
+        {
+          "date": "2026-12-10",
+          "value": 161.46
+        },
+        {
+          "date": "2026-12-11",
+          "value": 161.33
+        }
+      ]
+    },
+    "CPIAUCSL": {
+      "status": "ok",
+      "value": 337.196,
+      "date": "2026-11-01",
+      "error": null,
+      "history": [
+        {
+          "date": "2024-06-01",
+          "value": 313.044
+        },
+        {
+          "date": "2024-07-01",
+          "value": 313.569
+        },
+        {
+          "date": "2024-08-01",
+          "value": 314.062
+        },
+        {
+          "date": "2024-09-01",
+          "value": 314.732
+        },
+        {
+          "date": "2024-10-01",
+          "value": 315.631
+        },
+        {
+          "date": "2024-11-01",
+          "value": 316.528
+        },
+        {
+          "date": "2024-12-01",
+          "value": 317.604
+        },
+        {
+          "date": "2025-01-01",
+          "value": 318.961
+        },
+        {
+          "date": "2025-02-01",
+          "value": 319.679
+        },
+        {
+          "date": "2025-03-01",
+          "value": 319.785
+        },
+        {
+          "date": "2025-04-01",
+          "value": 320.302
+        },
+        {
+          "date": "2025-05-01",
+          "value": 320.62
+        },
+        {
+          "date": "2025-06-01",
+          "value": 321.435
+        },
+        {
+          "date": "2025-07-01",
+          "value": 322.169
+        },
+        {
+          "date": "2025-08-01",
+          "value": 323.291
+        },
+        {
+          "date": "2025-09-01",
+          "value": 324.245
+        },
+        {
+          "date": "2025-11-01",
+          "value": 325.063
+        },
+        {
+          "date": "2025-12-01",
+          "value": 326.031
+        },
+        {
+          "date": "2026-01-01",
+          "value": 326.588
+        },
+        {
+          "date": "2026-02-01",
+          "value": 327.46
+        },
+        {
+          "date": "2026-03-01",
+          "value": 330.293
+        },
+        {
+          "date": "2026-04-01",
+          "value": 332.407
+        },
+        {
+          "date": "2026-05-01",
+          "value": 333.979
+        },
+        {
+          "date": "2026-06-01",
+          "value": 332.568
+        },
+        {
+          "date": "2026-07-01",
+          "value": 332.813
+        },
+        {
+          "date": "2026-08-01",
+          "value": 334.131
+        },
+        {
+          "date": "2026-09-01",
+          "value": 336.298
+        },
+        {
+          "date": "2026-10-01",
+          "value": 337.476
+        },
+        {
+          "date": "2026-11-01",
+          "value": 337.196
+        }
+      ]
+    },
+    "CPILFESL": {
+      "status": "ok",
+      "value": 340.732,
+      "date": "2026-11-01",
+      "error": null,
+      "history": [
+        {
+          "date": "2024-06-01",
+          "value": 318.39
+        },
+        {
+          "date": "2024-07-01",
+          "value": 318.94
+        },
+        {
+          "date": "2024-08-01",
+          "value": 319.75
+        },
+        {
+          "date": "2024-09-01",
+          "value": 320.732
+        },
+        {
+          "date": "2024-10-01",
+          "value": 321.731
+        },
+        {
+          "date": "2024-11-01",
+          "value": 322.657
+        },
+        {
+          "date": "2024-12-01",
+          "value": 323.259
+        },
+        {
+          "date": "2025-01-01",
+          "value": 324.638
+        },
+        {
+          "date": "2025-02-01",
+          "value": 325.465
+        },
+        {
+          "date": "2025-03-01",
+          "value": 325.69
+        },
+        {
+          "date": "2025-04-01",
+          "value": 326.467
+        },
+        {
+          "date": "2025-05-01",
+          "value": 326.893
+        },
+        {
+          "date": "2025-06-01",
+          "value": 327.658
+        },
+        {
+          "date": "2025-07-01",
+          "value": 328.682
+        },
+        {
+          "date": "2025-08-01",
+          "value": 329.7
+        },
+        {
+          "date": "2025-09-01",
+          "value": 330.418
+        },
+        {
+          "date": "2025-11-01",
+          "value": 331.043
+        },
+        {
+          "date": "2025-12-01",
+          "value": 331.814
+        },
+        {
+          "date": "2026-01-01",
+          "value": 332.793
+        },
+        {
+          "date": "2026-02-01",
+          "value": 333.512
+        },
+        {
+          "date": "2026-03-01",
+          "value": 334.165
+        },
+        {
+          "date": "2026-04-01",
+          "value": 335.423
+        },
+        {
+          "date": "2026-05-01",
+          "value": 336.121
+        },
+        {
+          "date": "2026-06-01",
+          "value": 336.065
+        },
+        {
+          "date": "2026-07-01",
+          "value": 336.789
+        },
+        {
+          "date": "2026-08-01",
+          "value": 337.765
+        },
+        {
+          "date": "2026-09-01",
+          "value": 338.896
+        },
+        {
+          "date": "2026-10-01",
+          "value": 339.9
+        },
+        {
+          "date": "2026-11-01",
+          "value": 340.732
+        }
+      ]
+    },
+    "CUSR0000SEFV": {
+      "status": "ok",
+      "value": 402.163,
+      "date": "2026-11-01",
+      "error": null,
+      "history": [
+        {
+          "date": "2024-06-01",
+          "value": 368.616
+        },
+        {
+          "date": "2024-07-01",
+          "value": 369.383
+        },
+        {
+          "date": "2024-08-01",
+          "value": 370.348
+        },
+        {
+          "date": "2024-09-01",
+          "value": 371.604
+        },
+        {
+          "date": "2024-10-01",
+          "value": 372.486
+        },
+        {
+          "date": "2024-11-01",
+          "value": 373.53
+        },
+        {
+          "date": "2024-12-01",
+          "value": 374.644
+        },
+        {
+          "date": "2025-01-01",
+          "value": 375.532
+        },
+        {
+          "date": "2025-02-01",
+          "value": 376.991
+        },
+        {
+          "date": "2025-03-01",
+          "value": 378.363
+        },
+        {
+          "date": "2025-04-01",
+          "value": 380.039
+        },
+        {
+          "date": "2025-05-01",
+          "value": 381.228
+        },
+        {
+          "date": "2025-06-01",
+          "value": 382.75
+        },
+        {
+          "date": "2025-07-01",
+          "value": 383.808
+        },
+        {
+          "date": "2025-08-01",
+          "value": 384.909
+        },
+        {
+          "date": "2025-09-01",
+          "value": 385.451
+        },
+        {
+          "date": "2025-11-01",
+          "value": 387.202
+        },
+        {
+          "date": "2025-12-01",
+          "value": 389.889
+        },
+        {
+          "date": "2026-01-01",
+          "value": 390.471
+        },
+        {
+          "date": "2026-02-01",
+          "value": 391.706
+        },
+        {
+          "date": "2026-03-01",
+          "value": 392.652
+        },
+        {
+          "date": "2026-04-01",
+          "value": 393.546
+        },
+        {
+          "date": "2026-05-01",
+          "value": 394.728
+        },
+        {
+          "date": "2026-06-01",
+          "value": 395.633
+        },
+        {
+          "date": "2026-07-01",
+          "value": 396.859
+        },
+        {
+          "date": "2026-08-01",
+          "value": 397.868
+        },
+        {
+          "date": "2026-09-01",
+          "value": 398.783
+        },
+        {
+          "date": "2026-10-01",
+          "value": 400.85
+        },
+        {
+          "date": "2026-11-01",
+          "value": 402.163
+        }
+      ]
+    },
+    "UNRATE": {
+      "status": "ok",
+      "value": 4,
+      "date": "2026-11-01",
+      "error": null,
+      "history": [
+        {
+          "date": "2024-06-01",
+          "value": 4.1
+        },
+        {
+          "date": "2024-07-01",
+          "value": 4.2
+        },
+        {
+          "date": "2024-08-01",
+          "value": 4.2
+        },
+        {
+          "date": "2024-09-01",
+          "value": 4.1
+        },
+        {
+          "date": "2024-10-01",
+          "value": 4.1
+        },
+        {
+          "date": "2024-11-01",
+          "value": 4.2
+        },
+        {
+          "date": "2024-12-01",
+          "value": 4.1
+        },
+        {
+          "date": "2025-01-01",
+          "value": 4
+        },
+        {
+          "date": "2025-02-01",
+          "value": 4.2
+        },
+        {
+          "date": "2025-03-01",
+          "value": 4.2
+        },
+        {
+          "date": "2025-04-01",
+          "value": 4.2
+        },
+        {
+          "date": "2025-05-01",
+          "value": 4.3
+        },
+        {
+          "date": "2025-06-01",
+          "value": 4.1
+        },
+        {
+          "date": "2025-07-01",
+          "value": 4.3
+        },
+        {
+          "date": "2025-08-01",
+          "value": 4.3
+        },
+        {
+          "date": "2025-09-01",
+          "value": 4.4
+        },
+        {
+          "date": "2025-11-01",
+          "value": 4.5
+        },
+        {
+          "date": "2025-12-01",
+          "value": 4.4
+        },
+        {
+          "date": "2026-01-01",
+          "value": 4.3
+        },
+        {
+          "date": "2026-02-01",
+          "value": 4.4
+        },
+        {
+          "date": "2026-03-01",
+          "value": 4.3
+        },
+        {
+          "date": "2026-04-01",
+          "value": 4.3
+        },
+        {
+          "date": "2026-05-01",
+          "value": 4.3
+        },
+        {
+          "date": "2026-06-01",
+          "value": 4.2
+        },
+        {
+          "date": "2026-07-01",
+          "value": 4.1
+        },
+        {
+          "date": "2026-08-01",
+          "value": 4.1
+        },
+        {
+          "date": "2026-09-01",
+          "value": 4.2
+        },
+        {
+          "date": "2026-10-01",
+          "value": 4.1
+        },
+        {
+          "date": "2026-11-01",
+          "value": 4
+        }
+      ]
+    },
+    "CES0500000003": {
+      "status": "ok",
+      "value": 38.1,
+      "date": "2026-11-01",
+      "error": null,
+      "history": [
+        {
+          "date": "2024-06-01",
+          "value": 35.01
+        },
+        {
+          "date": "2024-07-01",
+          "value": 35.08
+        },
+        {
+          "date": "2024-08-01",
+          "value": 35.22
+        },
+        {
+          "date": "2024-09-01",
+          "value": 35.34
+        },
+        {
+          "date": "2024-10-01",
+          "value": 35.46
+        },
+        {
+          "date": "2024-11-01",
+          "value": 35.6
+        },
+        {
+          "date": "2024-12-01",
+          "value": 35.69
+        },
+        {
+          "date": "2025-01-01",
+          "value": 35.84
+        },
+        {
+          "date": "2025-02-01",
+          "value": 35.94
+        },
+        {
+          "date": "2025-03-01",
+          "value": 36.11
+        },
+        {
+          "date": "2025-04-01",
+          "value": 36.12
+        },
+        {
+          "date": "2025-05-01",
+          "value": 36.28
+        },
+        {
+          "date": "2025-06-01",
+          "value": 36.36
+        },
+        {
+          "date": "2025-07-01",
+          "value": 36.47
+        },
+        {
+          "date": "2025-08-01",
+          "value": 36.62
+        },
+        {
+          "date": "2025-09-01",
+          "value": 36.7
+        },
+        {
+          "date": "2025-10-01",
+          "value": 36.85
+        },
+        {
+          "date": "2025-11-01",
+          "value": 37
+        },
+        {
+          "date": "2025-12-01",
+          "value": 37.02
+        },
+        {
+          "date": "2026-01-01",
+          "value": 37.15
+        },
+        {
+          "date": "2026-02-01",
+          "value": 37.27
+        },
+        {
+          "date": "2026-03-01",
+          "value": 37.35
+        },
+        {
+          "date": "2026-04-01",
+          "value": 37.41
+        },
+        {
+          "date": "2026-05-01",
+          "value": 37.49
+        },
+        {
+          "date": "2026-06-01",
+          "value": 37.59
+        },
+        {
+          "date": "2026-07-01",
+          "value": 37.64
+        },
+        {
+          "date": "2026-08-01",
+          "value": 37.76
+        },
+        {
+          "date": "2026-09-01",
+          "value": 37.88
+        },
+        {
+          "date": "2026-10-01",
+          "value": 38.02
+        },
+        {
+          "date": "2026-11-01",
+          "value": 38.1
+        }
+      ]
+    },
+    "FEDFUNDS": {
+      "status": "ok",
+      "value": 3.88,
+      "date": "2026-11-01",
+      "error": null,
+      "history": [
+        {
+          "date": "2024-06-01",
+          "value": 5.33
+        },
+        {
+          "date": "2024-07-01",
+          "value": 5.33
+        },
+        {
+          "date": "2024-08-01",
+          "value": 5.33
+        },
+        {
+          "date": "2024-09-01",
+          "value": 5.13
+        },
+        {
+          "date": "2024-10-01",
+          "value": 4.83
+        },
+        {
+          "date": "2024-11-01",
+          "value": 4.64
+        },
+        {
+          "date": "2024-12-01",
+          "value": 4.48
+        },
+        {
+          "date": "2025-01-01",
+          "value": 4.33
+        },
+        {
+          "date": "2025-02-01",
+          "value": 4.33
+        },
+        {
+          "date": "2025-03-01",
+          "value": 4.33
+        },
+        {
+          "date": "2025-04-01",
+          "value": 4.33
+        },
+        {
+          "date": "2025-05-01",
+          "value": 4.33
+        },
+        {
+          "date": "2025-06-01",
+          "value": 4.33
+        },
+        {
+          "date": "2025-07-01",
+          "value": 4.33
+        },
+        {
+          "date": "2025-08-01",
+          "value": 4.33
+        },
+        {
+          "date": "2025-09-01",
+          "value": 4.22
+        },
+        {
+          "date": "2025-10-01",
+          "value": 4.09
+        },
+        {
+          "date": "2025-11-01",
+          "value": 3.88
+        },
+        {
+          "date": "2025-12-01",
+          "value": 3.72
+        },
+        {
+          "date": "2026-01-01",
+          "value": 3.64
+        },
+        {
+          "date": "2026-02-01",
+          "value": 3.64
+        },
+        {
+          "date": "2026-03-01",
+          "value": 3.64
+        },
+        {
+          "date": "2026-04-01",
+          "value": 3.64
+        },
+        {
+          "date": "2026-05-01",
+          "value": 3.63
+        },
+        {
+          "date": "2026-06-01",
+          "value": 3.63
+        },
+        {
+          "date": "2026-07-01",
+          "value": 3.63
+        },
+        {
+          "date": "2026-08-01",
+          "value": 3.63
+        },
+        {
+          "date": "2026-09-01",
+          "value": 3.75
+        },
+        {
+          "date": "2026-10-01",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-01",
+          "value": 3.88
+        }
+      ]
+    },
+    "DGS10": {
+      "status": "ok",
+      "value": 4.9,
+      "date": "2026-12-16",
+      "error": null,
+      "history": [
+        {
+          "date": "2026-11-05",
+          "value": 4.84
+        },
+        {
+          "date": "2026-11-06",
+          "value": 4.86
+        },
+        {
+          "date": "2026-11-09",
+          "value": 4.88
+        },
+        {
+          "date": "2026-11-10",
+          "value": 4.98
+        },
+        {
+          "date": "2026-11-12",
+          "value": 5.1
+        },
+        {
+          "date": "2026-11-13",
+          "value": 5.15
+        },
+        {
+          "date": "2026-11-16",
+          "value": 5.12
+        },
+        {
+          "date": "2026-11-17",
+          "value": 5.1
+        },
+        {
+          "date": "2026-11-18",
+          "value": 5.07
+        },
+        {
+          "date": "2026-11-19",
+          "value": 5.04
+        },
+        {
+          "date": "2026-11-20",
+          "value": 4.92
+        },
+        {
+          "date": "2026-11-23",
+          "value": 4.92
+        },
+        {
+          "date": "2026-11-24",
+          "value": 4.91
+        },
+        {
+          "date": "2026-11-25",
+          "value": 4.85
+        },
+        {
+          "date": "2026-11-27",
+          "value": 4.94
+        },
+        {
+          "date": "2026-11-30",
+          "value": 4.93
+        },
+        {
+          "date": "2026-12-01",
+          "value": 5.06
+        },
+        {
+          "date": "2026-12-02",
+          "value": 5.07
+        },
+        {
+          "date": "2026-12-03",
+          "value": 5.08
+        },
+        {
+          "date": "2026-12-04",
+          "value": 5.01
+        },
+        {
+          "date": "2026-12-07",
+          "value": 5.01
+        },
+        {
+          "date": "2026-12-08",
+          "value": 5.01
+        },
+        {
+          "date": "2026-12-09",
+          "value": 4.92
+        },
+        {
+          "date": "2026-12-10",
+          "value": 4.93
+        },
+        {
+          "date": "2026-12-11",
+          "value": 4.88
+        },
+        {
+          "date": "2026-12-14",
+          "value": 4.86
+        },
+        {
+          "date": "2026-12-15",
+          "value": 4.84
+        },
+        {
+          "date": "2026-12-16",
+          "value": 4.9
+        }
+      ]
+    },
+    "UMCSENT": {
+      "status": "ok",
+      "value": 48,
+      "date": "2026-10-01",
+      "error": null,
+      "history": [
+        {
+          "date": "2024-05-01",
+          "value": 69.1
+        },
+        {
+          "date": "2024-06-01",
+          "value": 68.2
+        },
+        {
+          "date": "2024-07-01",
+          "value": 66.4
+        },
+        {
+          "date": "2024-08-01",
+          "value": 67.9
+        },
+        {
+          "date": "2024-09-01",
+          "value": 70.1
+        },
+        {
+          "date": "2024-10-01",
+          "value": 70.5
+        },
+        {
+          "date": "2024-11-01",
+          "value": 71.8
+        },
+        {
+          "date": "2024-12-01",
+          "value": 74
+        },
+        {
+          "date": "2025-01-01",
+          "value": 71.7
+        },
+        {
+          "date": "2025-02-01",
+          "value": 64.7
+        },
+        {
+          "date": "2025-03-01",
+          "value": 57
+        },
+        {
+          "date": "2025-04-01",
+          "value": 52.2
+        },
+        {
+          "date": "2025-05-01",
+          "value": 52.2
+        },
+        {
+          "date": "2025-06-01",
+          "value": 60.7
+        },
+        {
+          "date": "2025-07-01",
+          "value": 61.7
+        },
+        {
+          "date": "2025-08-01",
+          "value": 58.2
+        },
+        {
+          "date": "2025-09-01",
+          "value": 55.1
+        },
+        {
+          "date": "2025-10-01",
+          "value": 53.6
+        },
+        {
+          "date": "2025-11-01",
+          "value": 51
+        },
+        {
+          "date": "2025-12-01",
+          "value": 52.9
+        },
+        {
+          "date": "2026-01-01",
+          "value": 56.4
+        },
+        {
+          "date": "2026-02-01",
+          "value": 56.6
+        },
+        {
+          "date": "2026-03-01",
+          "value": 53.3
+        },
+        {
+          "date": "2026-04-01",
+          "value": 49.8
+        },
+        {
+          "date": "2026-05-01",
+          "value": 44.8
+        },
+        {
+          "date": "2026-06-01",
+          "value": 49.5
+        },
+        {
+          "date": "2026-07-01",
+          "value": 55.2
+        },
+        {
+          "date": "2026-08-01",
+          "value": 51.7
+        },
+        {
+          "date": "2026-09-01",
+          "value": 48.1
+        },
+        {
+          "date": "2026-10-01",
+          "value": 48
+        }
+      ]
+    }
+  },
+  "gdelt": {
+    "taiwan_strait": {
+      "status": "ok",
+      "value": 100,
+      "date": "2026-12-18",
+      "error": null,
+      "article_count": 50,
+      "articles": [
+        {
+          "title": "HONOR Power 3 外觀曝光 ！ 超大雙 LED 閃光燈媲美手電筒 ， 電池容量傳增加近四成 - 手機品牌新聞",
+          "url": "https://www.eprice.com.tw/mobile/talk/6021/5827780/1",
+          "domain": "eprice.com.tw",
+          "seendate": "20261217T100000Z"
+        },
+        {
+          "title": "國民黨敗選檢討19天 吳欣岱酸 ： 結論是台灣人不知感謝 ？ | 政治 | 三立新聞網 SETN . COM",
+          "url": "https://www.setn.com/news/1957448",
+          "domain": "setn.com",
+          "seendate": "20261217T100000Z"
+        },
+        {
+          "title": "华为最亲民的阔直板来袭 ！ nova 17 View一月登场 ： 黑白红三色可选",
+          "url": "https://www.citnews.com.cn/news/225839",
+          "domain": "citnews.com.cn",
+          "seendate": "20261217T100000Z"
+        },
+        {
+          "title": "从专业显示到HDR教学实践 ： ProArt与青岛电影学院深化合作",
+          "url": "https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkemupz0371908.shtml",
+          "domain": "finance.sina.com.cn",
+          "seendate": "20261217T100000Z"
+        },
+        {
+          "title": "台央行升息半碼 房市管制4大鬆綁 | 中央銀行 | 選擇性信用管制",
+          "url": "https://www.ntdtv.com/b5/2026/12/17/a104159921.html",
+          "domain": "ntdtv.com",
+          "seendate": "20261217T100000Z"
+        },
+        {
+          "title": "Here What Went Down During Trump and Xi Meeting in Florida",
+          "url": "https://townhall.com/news/cameron-arcand/2026/12/16/heres-what-went-down-during-trump-and-xis-meeting-in-florida-n2688222",
+          "domain": "townhall.com",
+          "seendate": "20261217T100000Z"
+        },
+        {
+          "title": "搭建传统白酒与年轻人  对话  平台 中国大学生酒类创新创意大赛全国总决赛举行",
+          "url": "https://baijiahao.baidu.com/s?id=1884808828635660899",
+          "domain": "baijiahao.baidu.com",
+          "seendate": "20261217T100000Z"
+        },
+        {
+          "title": "翔安機場明年啟用 陳玉珍曝爭取共用航廈 、 設金門館 啟動噪音監測 | 兩岸要聞 | 兩岸",
+          "url": "https://udn.com/news/story/7331/9946675",
+          "domain": "udn.com",
+          "seendate": "20261217T100000Z"
+        },
+        {
+          "title": "Air Asia съкращава полети и застрашава туризма в Малайзия ᐉ Новини от Fakti . bg - Бизнес",
+          "url": "https://fakti.bg/biznes/1112242-air-asia-sakrashtava-poleti-i-zastrashava-turizma-v-malaizia",
+          "domain": "fakti.bg",
+          "seendate": "20261217T100000Z"
+        },
+        {
+          "title": "陸委會將開罰吳克群 、 明道 梁文傑痛批 ： 跟加入共青團差不多 - 臺北市",
+          "url": "https://news.ltn.com.tw/news/Taipei/breakingnews/5676028",
+          "domain": "news.ltn.com.tw",
+          "seendate": "20261217T100000Z"
+        }
+      ]
+    },
+    "north_korea": {
+      "status": "failed",
+      "value": null,
+      "date": null,
+      "error": "HTTP 429",
+      "article_count": 0,
+      "articles": []
+    },
+    "indopacific": {
+      "status": "failed",
+      "value": null,
+      "date": null,
+      "error": "This operation was aborted",
+      "article_count": 0,
+      "articles": []
+    },
+    "usfj_okinawa": {
+      "status": "ok",
+      "value": 100,
+      "date": "2026-12-18",
+      "error": null,
+      "article_count": 50,
+      "articles": [
+        {
+          "title": "沖繩鐵道一日遊2027年3月14日出發 進單軌電車車輛基地 、 走輕便鐵道遺跡",
+          "url": "https://n.yam.com/Article/20261215873287",
+          "domain": "n.yam.com",
+          "seendate": "20261215T033000Z"
+        },
+        {
+          "title": "중국산車  달리는 스파이  우려 , 美 - EU 잇달아 빗장｜동아일보",
+          "url": "https://www.donga.com/news/Economy/article/all/20261213/135191822/2",
+          "domain": "donga.com",
+          "seendate": "20261213T164500Z"
+        },
+        {
+          "title": "로봇 병사에 드론항모까지 … 전장에도 中  AI 굴기  [ 세계는 지금 ] ",
+          "url": "https://www.segye.com:443/newsView/20261209519948",
+          "domain": "segye.com",
+          "seendate": "20261212T083000Z"
+        },
+        {
+          "title": "Housing relief arrives on Okinawa as Marine base opens 224 new homes",
+          "url": "https://www.stripes.com/branches/marine_corps/2026-12-07/military-housing-camp-foster-okinawa-23688048.html",
+          "domain": "stripes.com",
+          "seendate": "20261207T114500Z"
+        },
+        {
+          "title": "U . S . Marine arrested in Japan Okinawa for alleged drunk driving - Xinhua",
+          "url": "https://english.news.cn/20261206/86b62705e2f245fb837576e9f3b85f6d/c.html",
+          "domain": "english.news.cn",
+          "seendate": "20261206T073000Z"
+        },
+        {
+          "title": "日退役陸上幕僚長示警2028年台海危機升溫 籲檢討 「 非核三原則 」： 不能讓中國認為有機可乘 | 國際",
+          "url": "https://newtalk.tw/news/view/2026-12-06/1075625",
+          "domain": "newtalk.tw",
+          "seendate": "20261206T073000Z"
+        },
+        {
+          "title": "US military holds 8th parachute drill at Okinawa base despite call for cancellation",
+          "url": "https://aa.com.tr/en/asia-pacific/us-military-holds-8th-parachute-drill-at-okinawa-base-despite-call-for-cancellation/4148822",
+          "domain": "aa.com.tr",
+          "seendate": "20261205T123000Z"
+        },
+        {
+          "title": "基地外飲酒禁止 、 １時間前倒し ／ 在日米軍 、 全国で午前０時から | 全国ニュース",
+          "url": "http://www.shikoku-np.co.jp/national/social/20261204000746",
+          "domain": "shikoku-np.co.jp",
+          "seendate": "20261204T110000Z"
+        },
+        {
+          "title": "基地外飲酒禁止 、 １時間前倒し ／ 在日米軍 、 全国で午前０時から | 全国ニュース",
+          "url": "http://www.shikoku-np.co.jp/national/main/20261204000746",
+          "domain": "shikoku-np.co.jp",
+          "seendate": "20261204T110000Z"
+        },
+        {
+          "title": "US military tightens off - duty drinking rules and imposes curfew after string of criminal conduct by servicemen in Japan",
+          "url": "https://ktvz.com/news/national-world/cnn-world/2026/12/03/us-military-tightens-off-duty-drinking-rules-and-imposes-curfew-after-string-of-criminal-conduct-by-servicemen-in-japan/",
+          "domain": "ktvz.com",
+          "seendate": "20261204T110000Z"
+        }
+      ]
+    },
+    "henoko": {
+      "status": "ok",
+      "value": 98,
+      "date": "2026-12-18",
+      "error": null,
+      "article_count": 50,
+      "articles": [
+        {
+          "title": "沖繩鐵道一日遊2027年3月14日出發 進單軌電車車輛基地 、 走輕便鐵道遺跡",
+          "url": "https://n.yam.com/Article/20261215873287",
+          "domain": "n.yam.com",
+          "seendate": "20261215T033000Z"
+        },
+        {
+          "title": "중국산車  달리는 스파이  우려 , 美 - EU 잇달아 빗장｜동아일보",
+          "url": "https://www.donga.com/news/Economy/article/all/20261213/135191822/2",
+          "domain": "donga.com",
+          "seendate": "20261213T164500Z"
+        },
+        {
+          "title": "로봇 병사에 드론항모까지 … 전장에도 中  AI 굴기  [ 세계는 지금 ] ",
+          "url": "https://www.segye.com:443/newsView/20261209519948",
+          "domain": "segye.com",
+          "seendate": "20261212T083000Z"
+        },
+        {
+          "title": "Housing relief arrives on Okinawa as Marine base opens 224 new homes",
+          "url": "https://www.stripes.com/branches/marine_corps/2026-12-07/military-housing-camp-foster-okinawa-23688048.html",
+          "domain": "stripes.com",
+          "seendate": "20261207T114500Z"
+        },
+        {
+          "title": "U . S . Marine arrested in Japan Okinawa for alleged drunk driving - Xinhua",
+          "url": "https://english.news.cn/20261206/86b62705e2f245fb837576e9f3b85f6d/c.html",
+          "domain": "english.news.cn",
+          "seendate": "20261206T073000Z"
+        },
+        {
+          "title": "US military holds 8th parachute drill at Okinawa base despite call for cancellation",
+          "url": "https://aa.com.tr/en/asia-pacific/us-military-holds-8th-parachute-drill-at-okinawa-base-despite-call-for-cancellation/4148822",
+          "domain": "aa.com.tr",
+          "seendate": "20261205T123000Z"
+        },
+        {
+          "title": "基地外飲酒禁止 、 １時間前倒し ／ 在日米軍 、 全国で午前０時から | 全国ニュース",
+          "url": "http://www.shikoku-np.co.jp/national/social/20261204000746",
+          "domain": "shikoku-np.co.jp",
+          "seendate": "20261204T110000Z"
+        },
+        {
+          "title": "基地外飲酒禁止 、 １時間前倒し ／ 在日米軍 、 全国で午前０時から | 全国ニュース",
+          "url": "http://www.shikoku-np.co.jp/national/main/20261204000746",
+          "domain": "shikoku-np.co.jp",
+          "seendate": "20261204T110000Z"
+        },
+        {
+          "title": "US military tightens off - duty drinking rules and imposes curfew after string of criminal conduct by servicemen in Japan",
+          "url": "https://ktvz.com/news/national-world/cnn-world/2026/12/03/us-military-tightens-off-duty-drinking-rules-and-imposes-curfew-after-string-of-criminal-conduct-by-servicemen-in-japan/",
+          "domain": "ktvz.com",
+          "seendate": "20261204T110000Z"
+        },
+        {
+          "title": "基地外飲酒禁止 、 1時間前倒し 在日米軍 、 全国で午前0時から｜信濃毎日新聞デジタル 信州 ・ 長野県のニュースサイト",
+          "url": "https://www.shinmai.co.jp/news/article/gfkn2026120401001581",
+          "domain": "shinmai.co.jp",
+          "seendate": "20261204T110000Z"
+        }
+      ]
+    },
+    "us_defense_budget": {
+      "status": "ok",
+      "value": 100,
+      "date": "2026-12-18",
+      "error": null,
+      "article_count": 50,
+      "articles": [
+        {
+          "title": "Japan new $50 Billion long range missile deal puts North Korea , China , and Russia on high alert – NaturalNews . com",
+          "url": "https://www.naturalnews.com/2026-12-16-japans-new-long-range-missile-countries-high-alert.html",
+          "domain": "naturalnews.com",
+          "seendate": "20261217T100000Z"
+        },
+        {
+          "title": "Bundeswehr - Standort in Friedberg soll militärisch und zivil genutzt werden",
+          "url": "https://www.hessenschau.de/gesellschaft/bundeswehr-standort-in-friedberg-soll-militaerisch-und-zivil-genutzt-werden-v3,bundeswehr-ausbau-hessen-100.html",
+          "domain": "hessenschau.de",
+          "seendate": "20261217T100000Z"
+        },
+        {
+          "title": "日媒称 ， 高市终于和特朗普谈了35分钟 ， 美方当天未发任何消息 ， 日媒还注意到一个扎心细节",
+          "url": "https://www.163.com/dy/article/LEB9NNER05504DOQ.html",
+          "domain": "163.com",
+          "seendate": "20261217T100000Z"
+        },
+        {
+          "title": "Germany Greenlights Elbit Missiles And German Production Line In Potential €7 Billion Deal",
+          "url": "https://www.i24news.tv/en/news/israel/defense/artc-germany-greenlights-elbit-missiles-and-german-production-line-in-potential-7-billion-deal",
+          "domain": "i24news.tv",
+          "seendate": "20261217T100000Z"
+        },
+        {
+          "title": "House rejects defense policy bill , raising concern it may fail for the first time",
+          "url": "https://www.nbcnews.com/politics/congress/house-rejects-defense-policy-bill-raising-concern-may-fail-first-time-rcna615102",
+          "domain": "nbcnews.com",
+          "seendate": "20261217T100000Z"
+        },
+        {
+          "title": "Großbritannien reaktiviert Kriegshandbuch für Ernstfall bis 2030",
+          "url": "https://www.kreiszeitung.de/politik/grossbritannien-reaktiviert-kriegshandbuch-fuer-ernstfall-bis-2030-zr-94643246.html",
+          "domain": "kreiszeitung.de",
+          "seendate": "20261217T100000Z"
+        },
+        {
+          "title": "House sinks defense spending bill for the 3rd time",
+          "url": "https://www.stripes.com/theaters/us/2026-12-17/ndaa-iran-war-epstein-congress-house-23782938.html",
+          "domain": "stripes.com",
+          "seendate": "20261217T100000Z"
+        },
+        {
+          "title": "Διάλεξη από το Ελεύθερο Πανεπιστήμιο Χαλανδρίου : « Η Ελλάδα και η μαύρη τρύπα των εξοπλισμών » ",
+          "url": "https://www.inewsgr.com/388/dialexi-apo-to-elefthero-panepistimio-chalandriou-i-ellada-kai-i-mavri-trypa-ton-exoplismon.htm",
+          "domain": "inewsgr.com",
+          "seendate": "20261217T100000Z"
+        },
+        {
+          "title": "Зонтик для Украины что даст система ПВО FREYJA , которую запустят в 2027 году против баллистики РФ",
+          "url": "https://focus.ua/opinions/778588-zontik-dlya-ukrainy-chto-dast-sistema-pvo-freyja-kotoruyu-zapustyat-v-2027-godu-protiv-ballistiki-rf",
+          "domain": "focus.ua",
+          "seendate": "20261217T100000Z"
+        },
+        {
+          "title": "47초간의 묵념까지 47년 걸렸다 ... 특전사로 돌아온 김오랑",
+          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295262&PAGE_CD=ET001&BLCK_NO=1&CMPT_CD=T0016",
+          "domain": "ohmynews.com",
+          "seendate": "20261217T100000Z"
+        }
+      ]
+    },
+    "trump_defense": {
+      "status": "ok",
+      "value": 100,
+      "date": "2026-12-18",
+      "error": null,
+      "article_count": 50,
+      "articles": [
+        {
+          "title": "Stunned CNN Star Sounds Off on Trump Epic G20 Fail",
+          "url": "https://www.thedailybeast.com/stunned-cnn-star-sounds-off-on-trumps-epic-g20-fail",
+          "domain": "thedailybeast.com",
+          "seendate": "20261217T100000Z"
+        },
+        {
+          "title": "Japan new $50 Billion long range missile deal puts North Korea , China , and Russia on high alert – NaturalNews . com",
+          "url": "https://www.naturalnews.com/2026-12-16-japans-new-long-range-missile-countries-high-alert.html",
+          "domain": "naturalnews.com",
+          "seendate": "20261217T100000Z"
+        },
+        {
+          "title": "Територіальні поступки - у США зробили неочікувану заяву - що запропонували Кремлю Політика",
+          "url": "https://tsn.ua/politika/u-ssha-zrobyly-nespodivanu-zaiavu-pro-terytorialni-postupky-shcho-zaproponuvaly-kremliu-3246231.html",
+          "domain": "tsn.ua",
+          "seendate": "20261217T100000Z"
+        },
+        {
+          "title": "US , united kingdom discuss narrower G20 finance agenda",
+          "url": "http://www.londonmercury.com/news/279508932/us-uk-discuss-narrower-g20-finance-agenda",
+          "domain": "londonmercury.com",
+          "seendate": "20261217T100000Z"
+        },
+        {
+          "title": "Kaitlan Collins Roasts Trump Goon With Showdown Prediction",
+          "url": "https://www.thedailybeast.com/kaitlan-collins-roasts-top-goon-with-prediction-on-showdown",
+          "domain": "thedailybeast.com",
+          "seendate": "20261217T100000Z"
+        },
+        {
+          "title": "Here What Went Down During Trump and Xi Meeting in Florida",
+          "url": "https://townhall.com/news/cameron-arcand/2026/12/16/heres-what-went-down-during-trump-and-xis-meeting-in-florida-n2688222",
+          "domain": "townhall.com",
+          "seendate": "20261217T100000Z"
+        },
+        {
+          "title": "Ректор МГИМО : Неприглашение генсека ООН на G20 указало на роль ИИ :: Новости дня / ВЗГЛЯД",
+          "url": "https://vz.ru/news/2026/12/17/1490257.html",
+          "domain": "vz.ru",
+          "seendate": "20261217T100000Z"
+        },
+        {
+          "title": "Евросоюз и Индия подписали крупнейшее в своей истории торговое соглашение",
+          "url": "https://www.km.ru/economics/2026/12/17/evropeiskii-soyuz-es/926290-evrosoyuz-i-indiya-podpisali-krupneishee-v-svoei-is",
+          "domain": "km.ru",
+          "seendate": "20261217T100000Z"
+        },
+        {
+          "title": "Приглашение Президента Ильхама Алиева на G20 подчеркивает возросший геополитический вес Азербайджана",
+          "url": "https://news.day.az/politics/1882051.html",
+          "domain": "news.day.az",
+          "seendate": "20261217T100000Z"
+        },
+        {
+          "title": "US , united kingdom discuss narrower G20 finance agenda",
+          "url": "http://www.taiwansun.com/news/279508932/us-uk-discuss-narrower-g20-finance-agenda",
+          "domain": "taiwansun.com",
+          "seendate": "20261217T100000Z"
+        }
+      ]
+    },
+    "us_economy_stress": {
+      "status": "failed",
+      "value": null,
+      "date": null,
+      "error": "This operation was aborted",
+      "article_count": 0,
+      "articles": []
+    }
+  }
+}
