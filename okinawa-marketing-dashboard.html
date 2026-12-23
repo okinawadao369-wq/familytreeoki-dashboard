@@ -623,7 +623,7 @@ body{background:var(--bg);color:var(--text);font-family:'Noto Sans JP','Hiragino
         <div style="background:var(--card2);border-radius:6px;padding:10px">
           <span class="road-tag road-express">高速IC</span>
           <strong style="color:var(--text);margin-left:6px">特別評価（計画購買型）</strong>
-          <div style="color:var(--text2);margin-top:4px">北中城IC（5.4万台）・西原IC（4.8万台）・金武IC（2.4万台）・宜野座IC（0.86万台）。広域集客で客単価高。</div>
+          <div style="color:var(--text2);margin-top:4px">西原〜北中城（5.5万台）・西原JCT〜西原（4.8万台）・屋嘉〜金武（2.4万台）・金武〜宜野座（1.9万台）。広域集客で客単価高。</div>
         </div>
         <div style="background:var(--card2);border-radius:6px;padding:10px">
           <span class="road-tag road-pref">県道</span>
@@ -654,11 +654,11 @@ body{background:var(--bg);color:var(--text);font-family:'Noto Sans JP','Hiragino
           <h4 style="color:var(--blue);margin-bottom:6px">国道58号 主要区間 立地評価</h4>
           <table style="width:100%;font-size:10px;border-collapse:collapse">
             <tr><th style="color:var(--text2);padding:3px;text-align:left">区間</th><th style="color:var(--text2);padding:3px">交通量</th><th style="color:var(--text2);padding:3px">評価</th></tr>
-            <tr><td style="padding:3px;color:var(--text)">浦添牧港</td><td style="padding:3px;text-align:center;color:var(--gold)">55,000台</td><td style="padding:3px;text-align:center"><span class="grade grade-S">S</span></td></tr>
-            <tr><td style="padding:3px;color:var(--text)">北谷美浜</td><td style="padding:3px;text-align:center;color:var(--gold)">63,851台</td><td style="padding:3px;text-align:center"><span class="grade grade-S">S</span></td></tr>
-            <tr><td style="padding:3px;color:var(--text)">宜野湾大謝名</td><td style="padding:3px;text-align:center;color:var(--blue)">45,000台</td><td style="padding:3px;text-align:center"><span class="grade grade-S">S</span></td></tr>
-            <tr><td style="padding:3px;color:var(--text)">嘉手納</td><td style="padding:3px;text-align:center;color:var(--blue)">28,676台</td><td style="padding:3px;text-align:center"><span class="grade grade-A">A</span></td></tr>
-            <tr><td style="padding:3px;color:var(--text)">読谷喜名</td><td style="padding:3px;text-align:center;color:var(--blue)">28,676台</td><td style="padding:3px;text-align:center"><span class="grade grade-A">A</span></td></tr>
+            <tr><td style="padding:3px;color:var(--text)">浦添市城間</td><td style="padding:3px;text-align:center;color:var(--gold)">57,324台</td><td style="padding:3px;text-align:center"><span class="grade grade-S">S</span></td></tr>
+            <tr><td style="padding:3px;color:var(--text)">北谷町北前</td><td style="padding:3px;text-align:center;color:var(--gold)">65,579台</td><td style="padding:3px;text-align:center"><span class="grade grade-S">S</span></td></tr>
+            <tr><td style="padding:3px;color:var(--text)">宜野湾市大謝名</td><td style="padding:3px;text-align:center;color:var(--blue)">57,465台</td><td style="padding:3px;text-align:center"><span class="grade grade-S">S</span></td></tr>
+            <tr><td style="padding:3px;color:var(--text)">読谷村比謝（嘉手納町境）</td><td style="padding:3px;text-align:center;color:var(--blue)">38,712台</td><td style="padding:3px;text-align:center"><span class="grade grade-A">A</span></td></tr>
+            <tr><td style="padding:3px;color:var(--text)">読谷村喜納</td><td style="padding:3px;text-align:center;color:var(--blue)">22,693台</td><td style="padding:3px;text-align:center"><span class="grade grade-A">A</span></td></tr>
           </table>
         </div>
       </div>
@@ -863,7 +863,7 @@ body{background:var(--bg);color:var(--text);font-family:'Noto Sans JP','Hiragino
             <th style="padding:6px 8px;text-align:center">総合</th>
             <th style="padding:6px 8px;text-align:center">タイプ</th>
             <th style="padding:6px 8px;text-align:right">GDP(百万円)</th>
-            <th style="padding:6px 8px;text-align:right">交通量</th>
+            <th style="padding:6px 8px;text-align:right">交通量（推計）</th>
             <th style="padding:6px 8px;text-align:center">幹線道路</th>
             <th style="padding:6px 8px;text-align:center">雇用</th>
             <th style="padding:6px 8px;text-align:center">取引</th>
@@ -981,7 +981,7 @@ const DATA_PROVENANCE = {
   macro_car:             {asOf:'2026-03', asOfLabel:'2026年3月末', source:'自動車検査登録情報協会「令和8年 自家用乗用車の世帯当たり普及台数」（2026-08-18公表）', confidence:'observed', note:'沖縄県は1.289台/世帯で全国24位（前年1.286台・25位）。保有932,062台÷世帯722,921（住民基本台帳R8.1.1）。全国平均1.001台、1位は福井県1.654台。2026-12-17に2021年3月末の値（1.285台・26位）から更新。'},
   macro_productivity:    {asOf:null, asOfLabel:null, source:'内閣府沖縄総合事務局経済産業部「沖縄における生産性向上に向けた労働生産性分析調査」', confidence:'estimated', note:'2026-09-20に出典機関を特定。ただし349万円/508万円がどの年度版の数値かはデータに未記載。'},
   macro_military_ratio:  {asOf:'2025-01', asOfLabel:'令和7年1月1日現在', source:'沖縄県知事公室基地対策課「沖縄の米軍及び自衛隊基地（統計資料集）」令和8年4月（原資料: 沖縄防衛局）', confidence:'observed', note:'2026-11-09に一次ソースで更新。令和7年1月1日現在、沖縄の米軍専用施設31施設・184,542千㎡／全国262,624千㎡＝70.27%（全国76施設の40.8%）。'},
-  road:                  {asOf:'2021', asOfLabel:'令和3年度調査', source:'国土交通省 令和3年度全国道路・街路交通情勢調査（道路交通センサス）箇所別基本表（沖縄県・全1,102区間）', confidence:'observed', note:'2026-12-23に市町村ごとの最大交通量・混雑度を箇所別基本表から取り直し（シート「道路交通センサス_R3_20260620」）。旧値は市町村コードの取り違えで別の市町村の値が混在していた。区間表（ROAD_NATIONAL・ROAD_PREF）の一部と行政区の交通量は推計を含む。次期は令和7年度調査の公表待ち。'},
+  road:                  {asOf:'2021', asOfLabel:'令和3年度調査', source:'国土交通省 令和3年度全国道路・街路交通情勢調査（道路交通センサス）箇所別基本表（沖縄県・全1,102区間）', confidence:'observed', note:'2026-12-23に市町村ごとの最大交通量・混雑度を箇所別基本表から取り直し（シート「道路交通センサス_R3_20260620」）。旧値は市町村コードの取り違えで別の市町村の値が混在していた。区間表は観測地点ごとの調査値。行政区TOP20の交通量は当社推計。次期は令和7年度調査の公表待ち。'},
   gdp_muni:              {asOf:'2023-04', asOfLabel:'令和5年度(2023年度)', source:'沖縄県「市町村民経済計算」令和5年度（2026-07-24公表）', confidence:'observed', note:'市町村別人口合計(1,470,217人)を沖縄県人口統計と突合し年度を特定。'},
   social_pop:            {asOf:'2026-11', asOfLabel:'2026年11月', source:'沖縄県統計課「推計人口」2026年11月1日現在（令和7年国勢調査確報値基準）', confidence:'observed'},
   social_poverty:        {asOf:'2014-01', asOfLabel:'平成26年(2014年)データ', source:'沖縄県「平成27年度沖縄県子どもの貧困実態調査」系', confidence:'estimated', note:'貧困率29.9%の出典は特定済み（macro_poverty参照）。同セクション内の他の格差指標は個別の出典が未記載。'},
@@ -2209,8 +2209,8 @@ function runDiagnosis(){
 
   const altReasons = {
     "那覇市":"GDP・人口最大。観光客と地元住民の双方を狙える。",
-    "浦添市":"国道58号最大交通量エリア。高成長・高購買力。",
-    "北谷町":"米軍市場+観光客の最強二重市場。最高交通量エリア。",
+    "浦添市":"県内最大の交通量（国道330号・仲間）。高成長・高購買力。",
+    "北谷町":"米軍市場+観光客の最強二重市場。国道58号で最も交通量が多いエリア。",
     "宜野湾市":"普天間返還後の成長率No.1。参入の今が最大窓口。",
     "北中城村":"高速IC近接・イオン集積。計画購買型高単価客層。",
     "西原町":"琉球大学・医療集積。教育・医療・若者需要が強い。",
@@ -2662,41 +2662,50 @@ function runDiagnosis(){
 // ══════════════════════════════════════════════════════
 
 // ─── 道路交通量データ ───────────────────────────────
+// 国土交通省 令和3年度 全国道路・街路交通情勢調査 箇所別基本表（沖縄県）の観測値。vol=24時間交通量(台/日)、cong=混雑度（同じ観測地点の区間で最大）。2026-12-23 全件差し替え
 const ROAD_NATIONAL = [
-  {road:"国道58号",seg:"那覇市安里〜古島",vol:78000,type:"national",score:99,area:"那覇"},
-  {road:"国道58号",seg:"那覇市おもろまち",vol:62000,type:"national",score:97,area:"那覇"},
-  {road:"国道58号",seg:"浦添市牧港",vol:55000,type:"national",score:96,area:"浦添"},
-  {road:"国道58号",seg:"宜野湾市大謝名",vol:48000,type:"national",score:94,area:"宜野湾"},
-  {road:"国道58号",seg:"北谷町美浜〜砂辺",vol:63851,type:"national",score:98,area:"北谷"},
-  {road:"国道58号",seg:"北谷町北前",vol:65579,type:"national",score:93,area:"北谷"},
-  {road:"国道58号",seg:"沖縄市高原",vol:38000,type:"national",score:88,area:"沖縄市"},
-  {road:"国道58号",seg:"嘉手納ロータリー",vol:28676,type:"national",score:82,area:"嘉手納"},
-  {road:"国道58号",seg:"読谷村喜名",vol:28676,type:"national",score:80,area:"読谷"},
-  {road:"国道58号",seg:"名護市街",vol:21000,type:"national",score:72,area:"名護"},
-  {road:"国道329号",seg:"北中城村喜舎場",vol:54529,type:"national",score:95,area:"北中城"},
-  {road:"国道329号",seg:"沖縄市泡瀬",vol:22000,type:"national",score:74,area:"沖縄市"},
-  {road:"国道329号",seg:"うるま市具志川",vol:18000,type:"national",score:68,area:"うるま"},
-  {road:"国道330号",seg:"西原町与那城",vol:48027,type:"national",score:93,area:"西原"},
-  {road:"国道331号",seg:"豊見城市豊崎",vol:38000,type:"national",score:87,area:"豊見城"},
-  {road:"国道506号",seg:"南風原町兼城（北IC）",vol:35000,type:"national",score:85,area:"南風原"},
-  {road:"沖縄自動車道",seg:"北中城IC",vol:54529,type:"express",score:95,area:"北中城"},
-  {road:"沖縄自動車道",seg:"西原IC",vol:48027,type:"express",score:93,area:"西原"},
-  {road:"沖縄自動車道",seg:"南風原北IC",vol:35000,type:"express",score:85,area:"南風原"},
-  {road:"沖縄自動車道",seg:"那覇IC",vol:42000,type:"express",score:90,area:"那覇"},
+  {road:"国道330号",seg:"浦添市仲間",vol:70296,type:"national",cong:2.29,area:"浦添"},
+  {road:"国道58号",seg:"北谷町北前",vol:65579,type:"national",cong:1.46,area:"北谷"},
+  {road:"国道58号",seg:"那覇市天久",vol:64508,type:"national",cong:1.49,area:"那覇"},
+  {road:"国道58号",seg:"北谷町浜川",vol:63851,type:"national",cong:1.29,area:"北谷"},
+  {road:"国道330号",seg:"浦添市沢岻",vol:63611,type:"national",cong:1.15,area:"浦添"},
+  {road:"国道58号",seg:"北谷町桑江",vol:57892,type:"national",cong:1.18,area:"北谷"},
+  {road:"国道58号",seg:"宜野湾市大謝名",vol:57465,type:"national",cong:1.33,area:"宜野湾"},
+  {road:"国道58号",seg:"浦添市城間",vol:57324,type:"national",cong:1.28,area:"浦添"},
+  {road:"国道58号",seg:"那覇市旭町",vol:53639,type:"national",cong:1.06,area:"那覇"},
+  {road:"国道331号",seg:"那覇市奥武山町",vol:52856,type:"national",cong:1.74,area:"那覇"},
+  {road:"国道506号(南風原道路)",seg:"南風原町宮平",vol:52245,type:"national",cong:0.8,area:"南風原"},
+  {road:"国道331号",seg:"豊見城市瀬長",vol:46740,type:"national",cong:1.56,area:"豊見城"},
+  {road:"国道330号",seg:"北中城村瑞慶覧",vol:46666,type:"national",cong:1.31,area:"北中城"},
+  {road:"国道58号",seg:"読谷村比謝",vol:38712,type:"national",cong:1.01,area:"読谷"},
+  {road:"国道329号",seg:"沖縄市登川",vol:35624,type:"national",cong:1.62,area:"沖縄市"},
+  {road:"国道329号",seg:"うるま市石川赤崎",vol:33759,type:"national",cong:1.33,area:"うるま"},
+  {road:"国道330号",seg:"沖縄市山里",vol:33569,type:"national",cong:1.22,area:"沖縄市"},
+  {road:"国道329号",seg:"西原町小那覇",vol:32848,type:"national",cong:1.37,area:"西原"},
+  {road:"国道58号",seg:"名護市世冨慶",vol:29272,type:"national",cong:0.87,area:"名護"},
+  {road:"国道58号",seg:"恩納村山田",vol:19353,type:"national",cong:0.58,area:"恩納"},
+  {road:"沖縄自動車道",seg:"西原〜北中城",vol:54529,type:"express",cong:1.04,area:"北中城"},
+  {road:"沖縄自動車道",seg:"西原JCT〜西原",vol:48027,type:"express",cong:0.86,area:"西原"},
+  {road:"沖縄自動車道",seg:"沖縄南〜沖縄北",vol:37592,type:"express",cong:0.8,area:"沖縄市"},
+  {road:"沖縄自動車道",seg:"石川〜屋嘉",vol:27190,type:"express",cong:0.81,area:"うるま"},
+  {road:"沖縄自動車道",seg:"屋嘉〜金武",vol:24381,type:"express",cong:0.74,area:"金武"},
+  {road:"沖縄自動車道",seg:"那覇〜西原JCT",vol:11400,type:"express",cong:0.26,area:"那覇"},
 ];
 const ROAD_PREF = [
-  {road:"県道81号（宜野湾バイパス）",vol:42000,type:"pref",score:88,area:"宜野湾"},
-  {road:"県道153号（浦添城間）",vol:32000,type:"pref",score:82,area:"浦添"},
-  {road:"県道130号（那覇）",vol:28000,type:"pref",score:80,area:"那覇"},
-  {road:"県道23号（北谷）",vol:25000,type:"pref",score:78,area:"北谷"},
-  {road:"県道34号（宜野湾〜北谷）",vol:22000,type:"pref",score:75,area:"北谷"},
-  {road:"県道12号（読谷）",vol:18000,type:"pref",score:68,area:"読谷"},
-  {road:"県道29号（うるま）",vol:16000,type:"pref",score:65,area:"うるま"},
-  {road:"県道13号（名護バイパス）",vol:14000,type:"pref",score:62,area:"名護"},
-  {road:"県道17号（恩納）",vol:19353,type:"pref",score:70,area:"恩納"},
-  {road:"県道48号（沖縄市）",vol:20000,type:"pref",score:72,area:"沖縄市"},
-  {road:"県道11号（南風原）",vol:15000,type:"pref",score:63,area:"南風原"},
-  {road:"県道7号（糸満）",vol:12000,type:"pref",score:58,area:"糸満"},
+  {road:"県道82号 那覇糸満線",seg:"那覇市首里崎山町",vol:39794,type:"pref",cong:1.39,area:"那覇市首里崎山町"},
+  {road:"県道85号 沖縄環状線",seg:"沖縄市海邦町",vol:35068,type:"pref",cong:1.1,area:"沖縄市海邦町"},
+  {road:"県道23号 沖縄北谷線",seg:"北谷町上勢頭",vol:34542,type:"pref",cong:0.83,area:"北谷町上勢頭"},
+  {road:"県道227号 総合運動公園線",seg:"北中城村渡口",vol:33056,type:"pref",cong:0.78,area:"北中城村渡口"},
+  {road:"県道153号",seg:"浦添市牧港",vol:32949,type:"pref",cong:0.52,area:"浦添市牧港"},
+  {road:"県道81号 宜野湾北中城線",seg:"宜野湾市喜友名",vol:31085,type:"pref",cong:0.74,area:"宜野湾市喜友名"},
+  {road:"県道221号 那覇内環状線",seg:"那覇市鏡原町",vol:30997,type:"pref",cong:0.94,area:"那覇市鏡原町"},
+  {road:"県道130号",seg:"北中城村瑞慶覧",vol:29231,type:"pref",cong:0.79,area:"北中城村瑞慶覧"},
+  {road:"県道34号 宜野湾西原線",seg:"宜野湾市大謝名",vol:27353,type:"pref",cong:1.84,area:"宜野湾市大謝名"},
+  {road:"県道256号 豊見城糸満線",seg:"豊見城市名嘉地",vol:26730,type:"pref",cong:2.75,area:"豊見城市名嘉地"},
+  {road:"県道29号 那覇北中城線",seg:"那覇市安里",vol:23665,type:"pref",cong:1.28,area:"那覇市安里"},
+  {road:"県道75号 沖縄石川線",seg:"沖縄市美原",vol:23592,type:"pref",cong:1.5,area:"沖縄市美原"},
+  {road:"県道74号 沖縄嘉手納線",seg:"沖縄市知花",vol:21688,type:"pref",cong:0.48,area:"沖縄市知花"},
+  {road:"県道255号 石川池原線",seg:"うるま市栄野比",vol:21162,type:"pref",cong:0.55,area:"うるま市栄野比"},
 ];
 
 // ─── GDP詳細データ ───────────────────────────────────
@@ -3190,8 +3199,8 @@ function initTab5(){
 
   // Traffic rank
   new Chart('trafficChart2',{type:'bar',data:{
-    labels:['浦添市仲間\n国道330','北谷町北前\n国道58','那覇市天久\n国道58','北谷町浜川\n国道58','西原～北中城\n沖縄道','沖縄南IC前※\n県道23','南風原町宮平\n国道506','豊見城市瀬長\n国道331','豊見城市金良\n国道506','読谷村比謝\n国道58'],
-    datasets:[{label:'交通量（台/日・R3センサス／※推計区間）',data:[70296,65579,64508,63851,54529,53110,52245,46740,44407,38712],
+    labels:['浦添市仲間\n国道330号','北谷町北前\n国道58号','那覇市天久\n国道58号','北谷町浜川\n国道58号','浦添市沢岻\n国道330号','北谷町桑江\n国道58号','宜野湾市大謝名\n国道58号','浦添市城間\n国道58号','西原〜北中城\n高速','那覇市旭町\n国道58号'],
+    datasets:[{label:'交通量（台/日）',data:[70296,65579,64508,63851,63611,57892,57465,57324,54529,53639],
       backgroundColor:'#14b8a6aa',borderRadius:3}]
   },options:{responsive:true,maintainAspectRatio:false,
     scales:{x:{ticks:{font:{size:8}},grid:{color:'#1e2a3a'}},y:{grid:{color:'#1e2a3a'}}},
@@ -3374,24 +3383,24 @@ function initTab11(){
   // 国道テーブル
   const rt = document.getElementById('road-nat-table');
   if(rt && rt.innerHTML===''){
-    rt.innerHTML = `<thead><tr><th>路線</th><th>区間</th><th>交通量</th><th>スコア</th></tr></thead><tbody>`+
+    rt.innerHTML = `<thead><tr><th>路線</th><th>観測地点</th><th>交通量</th><th>混雑度</th></tr></thead><tbody>`+
       ROAD_NATIONAL.map(d=>`<tr>
         <td><span class="${d.type==='express'?'road-express':'road-national'}">${d.road.replace('沖縄自動車道','高速')}</span></td>
         <td style="color:var(--text2)">${d.seg}</td>
         <td><span class="stat-num" style="color:var(--gold)">${d.vol.toLocaleString()}</span>
           <span class="traffic-bar" style="width:${d.vol/800}px;background:linear-gradient(90deg,var(--blue),var(--gold))"></span></td>
-        <td><span class="score-chip ${d.score>=95?'chip-s':d.score>=85?'chip-a':'chip-b'}">${d.score}</span></td>
+        <td><span class="score-chip" style="color:${d.cong>=1.25?'#ef4444':d.cong>=1?'#f59e0b':'#34d399'}">${d.cong.toFixed(2)}</span></td>
       </tr>`).join('')+'</tbody>';
   }
 
   // 県道テーブル
   const pt = document.getElementById('road-pref-table');
   if(pt && pt.innerHTML===''){
-    pt.innerHTML = `<thead><tr><th>路線</th><th>交通量</th><th>スコア</th></tr></thead><tbody>`+
+    pt.innerHTML = `<thead><tr><th>路線・観測地点</th><th>交通量</th><th>混雑度</th></tr></thead><tbody>`+
       ROAD_PREF.map(d=>`<tr>
-        <td><span class="road-pref">${d.road.substring(0,8)}</span><span style="color:var(--text2);font-size:9px;margin-left:3px">${d.road.substring(8,20)}</span></td>
+        <td><span class="road-pref">${d.road}</span><span style="color:var(--text2);font-size:9px;margin-left:3px">${d.seg}</span></td>
         <td><span class="stat-num" style="color:var(--blue)">${d.vol.toLocaleString()}</span></td>
-        <td><span class="score-chip ${d.score>=85?'chip-a':'chip-b'}">${d.score}</span></td>
+        <td><span class="score-chip" style="color:${d.cong>=1.25?'#ef4444':d.cong>=1?'#f59e0b':'#34d399'}">${d.cong.toFixed(2)}</span></td>
       </tr>`).join('')+'</tbody>';
   }
 
@@ -3399,7 +3408,7 @@ function initTab11(){
   if(document.getElementById('road-score-chart') && !document.getElementById('road-score-chart')._chart){
     const allRoads = [...ROAD_NATIONAL,...ROAD_PREF].sort((a,b)=>b.vol-a.vol).slice(0,16);
     const c = new Chart('road-score-chart',{type:'bar',data:{
-      labels:allRoads.map(d=>d.seg||d.road),
+      labels:allRoads.map(d=>d.seg+' '+d.road.split(' ')[0]),
       datasets:[{label:'交通量（台/日）',data:allRoads.map(d=>d.vol),
         backgroundColor:allRoads.map(d=>d.type==='express'?'#f97316aa':d.type==='national'?'#ef4444aa':'#3b82f6aa'),
         borderRadius:3}]
@@ -4065,7 +4074,7 @@ const GDP_DIST52 = [
 {city:"那覇市",dist:"繁多川・那覇新港",gdp_est:81067,pct:5.6,type:"物流商業",note:"那覇港物流・卸売",color:"#8b5cf6"},
 {city:"那覇市",dist:"壺屋・松尾",gdp_est:63695,pct:4.4,type:"観光商業",note:"壺屋やちむん通り・伝統工芸",color:"#f59e0b"},
 // ─── 浦添市 ───
-{city:"浦添市",dist:"牧港（国道58号核心）",gdp_est:89955,pct:21.3,type:"商業核",note:"国道58号最大交通量・商業集積",color:"#3b82f6"},
+{city:"浦添市",dist:"牧港（国道58号核心）",gdp_est:89955,pct:21.3,type:"商業核",note:"国道58号の幹線沿い・商業集積",color:"#3b82f6"},
 {city:"浦添市",dist:"城間・屋富祖",gdp_est:73484,pct:17.4,type:"住宅商業",note:"住宅地・サンエー・生活圏商業",color:"#10b981"},
 {city:"浦添市",dist:"経塚・伊祖（西海岸道路）",gdp_est:66305,pct:15.7,type:"商業核",note:"西海岸道路・大型商業集積中",color:"#3b82f6"},
 {city:"浦添市",dist:"浦添市前田（キャンプキンサー跡）",gdp_est:48989,pct:11.6,type:"商業核",note:"返還跡地開発・新商業エリア",color:"#ec4899"},
@@ -5874,7 +5883,7 @@ function toggleCheck(stateKey, id, biz, area) {
 
   <!-- 道路交通量 -->
   <div class="stat-section">
-    <div class="stat-section-title">🛣️ 道路別交通量（台/日・区間の目安。市町村ごとの最大値と「主要道路別ランキング」はR3道路交通センサスの区間値で確認済み、その他の区間は推計を含む） <span class="prov-slot" data-prov="road" data-compact="1"></span></div>
+    <div class="stat-section-title">🛣️ 道路別交通量 — 国の調査値・令和3年度（台/日） <span class="prov-slot" data-prov="road" data-compact="1"></span></div>
     <div class="hub-grid">
       <div>
         <div style="font-size:10px;font-weight:700;color:var(--text2);margin-bottom:6px">国道・高速</div>
@@ -5886,7 +5895,7 @@ function toggleCheck(stateKey, id, biz, area) {
       </div>
     </div>
     <div style="margin-top:10px">
-      <div style="font-size:10px;font-weight:700;color:var(--text2);margin-bottom:6px">エリア別交通量スコア（道路立地評価）</div>
+      <div style="font-size:10px;font-weight:700;color:var(--text2);margin-bottom:6px">交通量の多い観測地点 上位16（台/日）</div>
       <div class="chart-wrap"><canvas id="road-score-chart"></canvas></div>
     </div>
   </div>
