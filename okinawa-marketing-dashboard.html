@@ -285,7 +285,7 @@ body{background:var(--bg);color:var(--text);font-family:'Noto Sans JP','Hiragino
 <body>
 <div id="header">
   <h1>🧭 沖縄エリアマーケティング・インテリジェンス AXIS v2.0</h1>
-  <p>社会学・行動学・心理学・経済学・統計学・歴史文化・地政学 — 統一思考フレームワーク | koya Intelligence | <span id="axis-upd">2026-12-17更新</span></p>
+  <p>社会学・行動学・心理学・経済学・統計学・歴史文化・地政学 — 統一思考フレームワーク | koya Intelligence | <span id="axis-upd">2026-12-23更新</span></p>
 </div>
 <div id="nav">
   <button class="nav-btn active" onclick="showTab('t1')">🏆 総合スコア</button>
@@ -590,8 +590,8 @@ body{background:var(--bg);color:var(--text);font-family:'Noto Sans JP','Hiragino
   <div class="sec-sub">住所から国道・県道・市町村道を特定し、交通量・交差点ポジション・左右折入りやすさを数値化。道路の「前後」「左右」によって商業成功率が劇的に変わる。</div>
   <span class="prov-banner-slot" data-keys="road"></span>
   <div class="kpi-row">
-    <div class="kpi gold"><div class="val">63,851</div><div class="lbl">最大交通量（国道58号/北谷）台/日</div></div>
-    <div class="kpi blue"><div class="val">55,000</div><div class="lbl">浦添牧港 交通量 台/日</div></div>
+    <div class="kpi gold"><div class="val">70,296</div><div class="lbl">県内最大交通量（国道330号／浦添市仲間）台/日・R3センサス</div></div>
+    <div class="kpi blue"><div class="val">65,579</div><div class="lbl">国道58号の最大（北谷町北前）台/日・R3センサス</div></div>
     <div class="kpi green"><div class="val">1位</div><div class="lbl">国道58号 商業影響力</div></div>
     <div class="kpi purple"><div class="val">IC近接</div><div class="lbl">高速道路IC = 最強立地条件</div></div>
   </div>
@@ -618,7 +618,7 @@ body{background:var(--bg);color:var(--text);font-family:'Noto Sans JP','Hiragino
         <div style="background:var(--card2);border-radius:6px;padding:10px">
           <span class="road-tag road-national">国道</span>
           <strong style="color:var(--text);margin-left:6px">最高評価（スコア×1.5）</strong>
-          <div style="color:var(--text2);margin-top:4px">国道58号（那覇〜名護）: 最大6.4万台/日。国道329号（東海岸）: 中部串刺し。全国道はSランク立地の必須条件。</div>
+          <div style="color:var(--text2);margin-top:4px">国道58号（那覇〜名護）: 最大6.6万台/日（北谷町北前、R3道路交通センサス）。国道329号（東海岸）: 中部串刺し。全国道はSランク立地の必須条件。</div>
         </div>
         <div style="background:var(--card2);border-radius:6px;padding:10px">
           <span class="road-tag road-express">高速IC</span>
@@ -981,7 +981,7 @@ const DATA_PROVENANCE = {
   macro_car:             {asOf:'2026-03', asOfLabel:'2026年3月末', source:'自動車検査登録情報協会「令和8年 自家用乗用車の世帯当たり普及台数」（2026-08-18公表）', confidence:'observed', note:'沖縄県は1.289台/世帯で全国24位（前年1.286台・25位）。保有932,062台÷世帯722,921（住民基本台帳R8.1.1）。全国平均1.001台、1位は福井県1.654台。2026-12-17に2021年3月末の値（1.285台・26位）から更新。'},
   macro_productivity:    {asOf:null, asOfLabel:null, source:'内閣府沖縄総合事務局経済産業部「沖縄における生産性向上に向けた労働生産性分析調査」', confidence:'estimated', note:'2026-09-20に出典機関を特定。ただし349万円/508万円がどの年度版の数値かはデータに未記載。'},
   macro_military_ratio:  {asOf:'2025-01', asOfLabel:'令和7年1月1日現在', source:'沖縄県知事公室基地対策課「沖縄の米軍及び自衛隊基地（統計資料集）」令和8年4月（原資料: 沖縄防衛局）', confidence:'observed', note:'2026-11-09に一次ソースで更新。令和7年1月1日現在、沖縄の米軍専用施設31施設・184,542千㎡／全国262,624千㎡＝70.27%（全国76施設の40.8%）。'},
-  road:                  {asOf:null, asOfLabel:null, source:'全国道路・街路交通情勢調査（道路交通センサス／国土交通省）', confidence:'estimated', note:'調査主体名は画面内バッジで既に明示。調査年度がデータに未記載（令和3年度調査ベースの可能性が高いが未確認）。次期データは令和7年度(2025年9〜11月実施)調査の公表待ち。'},
+  road:                  {asOf:'2021', asOfLabel:'令和3年度調査', source:'国土交通省 令和3年度全国道路・街路交通情勢調査（道路交通センサス）箇所別基本表（沖縄県・全1,102区間）', confidence:'observed', note:'2026-12-23に市町村ごとの最大交通量・混雑度を箇所別基本表から取り直し（シート「道路交通センサス_R3_20260620」）。旧値は市町村コードの取り違えで別の市町村の値が混在していた。区間表（ROAD_NATIONAL・ROAD_PREF）の一部と行政区の交通量は推計を含む。次期は令和7年度調査の公表待ち。'},
   gdp_muni:              {asOf:'2023-04', asOfLabel:'令和5年度(2023年度)', source:'沖縄県「市町村民経済計算」令和5年度（2026-07-24公表）', confidence:'observed', note:'市町村別人口合計(1,470,217人)を沖縄県人口統計と突合し年度を特定。'},
   social_pop:            {asOf:'2026-11', asOfLabel:'2026年11月', source:'沖縄県統計課「推計人口」2026年11月1日現在（令和7年国勢調査確報値基準）', confidence:'observed'},
   social_poverty:        {asOf:'2014-01', asOfLabel:'平成26年(2014年)データ', source:'沖縄県「平成27年度沖縄県子どもの貧困実態調査」系', confidence:'estimated', note:'貧困率29.9%の出典は特定済み（macro_poverty参照）。同セクション内の他の格差指標は個別の出典が未記載。'},
@@ -1034,24 +1034,24 @@ function tabAsOfBanner(keys){
 }
 // ===================== DATA =====================
 const MUNI_DATA = [
-  {name:"那覇市",region:"那覇",score:86.8,grade:"S",pop:311073,gdp:1447620,income:2691,growth:5.2,traffic:50000,roads:"国道58,329,330,331,332号",topDistricts:"久茂地,おもろまち,牧志"},
-  {name:"浦添市",region:"中部",score:82.4,grade:"S",pop:115716,gdp:422323,income:2448,growth:1.9,traffic:55000,roads:"国道58号・バイパス",topDistricts:"牧港,城間,経塚"},
-  {name:"北谷町",region:"中部",score:81.1,grade:"S",pop:28436,gdp:96093,income:2796,growth:9.1,traffic:63851,roads:"国道58号・バイパス",topDistricts:"美浜,北前,砂辺"},
-  {name:"宜野湾市",region:"中部",score:78.6,grade:"A",pop:100158,gdp:224436,income:2163,growth:-1.8,traffic:45000,roads:"国道58号・バイパス",topDistricts:"大謝名,真栄原,普天間"},
+  {name:"那覇市",region:"那覇",score:86.8,grade:"S",pop:311073,gdp:1447620,income:2691,growth:5.2,traffic:64508,roads:"国道58,329,330,331,332号",topDistricts:"久茂地,おもろまち,牧志"},
+  {name:"浦添市",region:"中部",score:82.4,grade:"S",pop:115716,gdp:422323,income:2448,growth:1.9,traffic:70296,roads:"国道58号・バイパス",topDistricts:"牧港,城間,経塚"},
+  {name:"北谷町",region:"中部",score:81.1,grade:"S",pop:28436,gdp:96093,income:2796,growth:9.1,traffic:65579,roads:"国道58号・バイパス",topDistricts:"美浜,北前,砂辺"},
+  {name:"宜野湾市",region:"中部",score:78.6,grade:"A",pop:100158,gdp:224436,income:2163,growth:-1.8,traffic:70296,roads:"国道58号・バイパス",topDistricts:"大謝名,真栄原,普天間"},
   {name:"北中城村",region:"中部",score:73.1,grade:"A",pop:18052,gdp:44612,income:2325,growth:1.5,traffic:54529,roads:"国道329号・高速IC",topDistricts:"喜舎場,大城,石平"},
-  {name:"沖縄市",region:"中部",score:72.7,grade:"A",pop:141894,gdp:341536,income:2067,growth:1.7,traffic:37592,roads:"国道329,330号",topDistricts:"コザ,泡瀬,美里"},
-  {name:"西原町",region:"中部",score:72.2,grade:"A",pop:35280,gdp:127222,income:2321,growth:3.3,traffic:48027,roads:"国道330号・高速IC",topDistricts:"与那城,小橋川,棚原"},
-  {name:"名護市",region:"北部",score:69.0,grade:"A",pop:66084,gdp:206910,income:2127,growth:-6.4,traffic:21000,roads:"国道58,329,505,449号",topDistricts:"名護市街,辺野古,羽地"},
+  {name:"沖縄市",region:"中部",score:72.7,grade:"A",pop:141894,gdp:341536,income:2067,growth:1.7,traffic:53110,roads:"国道329,330号",topDistricts:"コザ,泡瀬,美里"},
+  {name:"西原町",region:"中部",score:72.2,grade:"A",pop:35280,gdp:127222,income:2321,growth:3.3,traffic:54529,roads:"国道330号・高速IC",topDistricts:"与那城,小橋川,棚原"},
+  {name:"名護市",region:"北部",score:69.0,grade:"A",pop:66084,gdp:206910,income:2127,growth:-6.4,traffic:29272,roads:"国道58,329,505,449号",topDistricts:"名護市街,辺野古,羽地"},
   {name:"恩納村",region:"北部",score:68.6,grade:"A",pop:11215,gdp:60701,income:2668,growth:23.5,traffic:19353,roads:"国道58号",topDistricts:"恩納,山田,仲泊"},
-  {name:"うるま市",region:"中部",score:66.1,grade:"A",pop:128437,gdp:294734,income:1798,growth:8.7,traffic:28895,roads:"国道329,330号",topDistricts:"具志川,石川,与那城"},
-  {name:"嘉手納町",region:"中部",score:64.8,grade:"B",pop:13229,gdp:41577,income:3352,growth:5.8,traffic:28676,roads:"国道58号",topDistricts:"嘉手納,屋良,水釜"},
-  {name:"読谷村",region:"中部",score:63.2,grade:"B",pop:41532,gdp:63515,income:2110,growth:1.1,traffic:28676,roads:"国道58号読谷道路",topDistricts:"喜名,比謝,座喜味"},
-  {name:"豊見城市",region:"南部",score:59.4,grade:"B",pop:65669,gdp:176772,income:2305,growth:6.6,traffic:0,roads:"国道332号",topDistricts:"豊崎,高安,翁長"},
-  {name:"南風原町",region:"南部",score:59.1,grade:"B",pop:41513,gdp:102333,income:2357,growth:6.5,traffic:11400,roads:"国道506号・高速IC",topDistricts:"兼城,宮平,本部"},
-  {name:"宮古島市",region:"離島",score:55.7,grade:"B",pop:52012,gdp:192914,income:2346,growth:9.7,traffic:12000,roads:"国道390号",topDistricts:"平良,伊良部,下地"},
-  {name:"糸満市",region:"南部",score:55.0,grade:"B",pop:60664,gdp:146485,income:2053,growth:3.3,traffic:0,roads:"国道331,507号",topDistricts:"糸満市街,潮平,名城"},
-  {name:"石垣市",region:"離島",score:54.5,grade:"B",pop:47735,gdp:174954,income:2218,growth:7.6,traffic:10000,roads:"国道390号",topDistricts:"石垣市街,新川,川平"},
-  {name:"南城市",region:"南部",score:53.0,grade:"B",pop:45350,gdp:92065,income:2076,growth:4.4,traffic:0,roads:"国道331号",topDistricts:"大里,知念,玉城"},
+  {name:"うるま市",region:"中部",score:66.1,grade:"A",pop:128437,gdp:294734,income:1798,growth:8.7,traffic:34732,roads:"国道329,330号",topDistricts:"具志川,石川,与那城"},
+  {name:"嘉手納町",region:"中部",score:64.8,grade:"B",pop:13229,gdp:41577,income:3352,growth:5.8,traffic:63851,roads:"国道58号",topDistricts:"嘉手納,屋良,水釜"},
+  {name:"読谷村",region:"中部",score:63.2,grade:"B",pop:41532,gdp:63515,income:2110,growth:1.1,traffic:38712,roads:"国道58号読谷道路",topDistricts:"喜名,比謝,座喜味"},
+  {name:"豊見城市",region:"南部",score:59.4,grade:"B",pop:65669,gdp:176772,income:2305,growth:6.6,traffic:46740,roads:"国道332号",topDistricts:"豊崎,高安,翁長"},
+  {name:"南風原町",region:"南部",score:59.1,grade:"B",pop:41513,gdp:102333,income:2357,growth:6.5,traffic:52245,roads:"国道506号・高速IC",topDistricts:"兼城,宮平,本部"},
+  {name:"宮古島市",region:"離島",score:55.7,grade:"B",pop:52012,gdp:192914,income:2346,growth:9.7,traffic:15801,roads:"国道390号",topDistricts:"平良,伊良部,下地"},
+  {name:"糸満市",region:"南部",score:55.0,grade:"B",pop:60664,gdp:146485,income:2053,growth:3.3,traffic:24233,roads:"国道331,507号",topDistricts:"糸満市街,潮平,名城"},
+  {name:"石垣市",region:"離島",score:54.5,grade:"B",pop:47735,gdp:174954,income:2218,growth:7.6,traffic:12563,roads:"国道390号",topDistricts:"石垣市街,新川,川平"},
+  {name:"南城市",region:"南部",score:53.0,grade:"B",pop:45350,gdp:92065,income:2076,growth:4.4,traffic:21298,roads:"国道331号",topDistricts:"大里,知念,玉城"},
 ];
 
 const TOP50 = [
@@ -2668,7 +2668,7 @@ const ROAD_NATIONAL = [
   {road:"国道58号",seg:"浦添市牧港",vol:55000,type:"national",score:96,area:"浦添"},
   {road:"国道58号",seg:"宜野湾市大謝名",vol:48000,type:"national",score:94,area:"宜野湾"},
   {road:"国道58号",seg:"北谷町美浜〜砂辺",vol:63851,type:"national",score:98,area:"北谷"},
-  {road:"国道58号",seg:"北谷町北前",vol:45000,type:"national",score:93,area:"北谷"},
+  {road:"国道58号",seg:"北谷町北前",vol:65579,type:"national",score:93,area:"北谷"},
   {road:"国道58号",seg:"沖縄市高原",vol:38000,type:"national",score:88,area:"沖縄市"},
   {road:"国道58号",seg:"嘉手納ロータリー",vol:28676,type:"national",score:82,area:"嘉手納"},
   {road:"国道58号",seg:"読谷村喜名",vol:28676,type:"national",score:80,area:"読谷"},
@@ -3190,8 +3190,8 @@ function initTab5(){
 
   // Traffic rank
   new Chart('trafficChart2',{type:'bar',data:{
-    labels:['北谷美浜\n国道58','浦添牧港\n国道58','那覇空港\n国道331','宜野湾大謝名\n国道58','北中城喜舎場\n高速IC','那覇久茂地\n国道58','浦添城間\n国道58','那覇おもろ\n国道58','嘉手納\n国道58','読谷喜名\n国道58'],
-    datasets:[{label:'交通量（台/日）',data:[63851,55000,55000,45000,54529,50000,48000,42000,28676,28676],
+    labels:['浦添市仲間\n国道330','北谷町北前\n国道58','那覇市天久\n国道58','北谷町浜川\n国道58','西原～北中城\n沖縄道','沖縄南IC前※\n県道23','南風原町宮平\n国道506','豊見城市瀬長\n国道331','豊見城市金良\n国道506','読谷村比謝\n国道58'],
+    datasets:[{label:'交通量（台/日・R3センサス／※推計区間）',data:[70296,65579,64508,63851,54529,53110,52245,46740,44407,38712],
       backgroundColor:'#14b8a6aa',borderRadius:3}]
   },options:{responsive:true,maintainAspectRatio:false,
     scales:{x:{ticks:{font:{size:8}},grid:{color:'#1e2a3a'}},y:{grid:{color:'#1e2a3a'}}},
@@ -5874,7 +5874,7 @@ function toggleCheck(stateKey, id, biz, area) {
 
   <!-- 道路交通量 -->
   <div class="stat-section">
-    <div class="stat-section-title">🛣️ 道路別交通量 — 実測値（台/日） <span class="prov-slot" data-prov="road" data-compact="1"></span></div>
+    <div class="stat-section-title">🛣️ 道路別交通量（台/日・区間の目安。市町村ごとの最大値と「主要道路別ランキング」はR3道路交通センサスの区間値で確認済み、その他の区間は推計を含む） <span class="prov-slot" data-prov="road" data-compact="1"></span></div>
     <div class="hub-grid">
       <div>
         <div style="font-size:10px;font-weight:700;color:var(--text2);margin-bottom:6px">国道・高速</div>
