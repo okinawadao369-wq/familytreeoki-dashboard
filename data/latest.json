@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T10:10:17.248+09:00",
+  "fetched_at": "2026-12-28T10:56:12.042+09:00",
   "fred_ok_count": 9,
   "fred_total": 9,
   "gdelt_ok_count": 0,
@@ -1131,7 +1131,7 @@
       "status": "failed",
       "value": null,
       "date": null,
-      "error": "fetch failed",
+      "error": "HTTP 429",
       "article_count": 0,
       "articles": []
     },
@@ -1139,7 +1139,7 @@
       "status": "failed",
       "value": null,
       "date": null,
-      "error": "fetch failed",
+      "error": "HTTP 429",
       "article_count": 0,
       "articles": []
     },
@@ -1147,7 +1147,7 @@
       "status": "failed",
       "value": null,
       "date": null,
-      "error": "fetch failed",
+      "error": "HTTP 429",
       "article_count": 0,
       "articles": []
     },
@@ -1155,7 +1155,7 @@
       "status": "failed",
       "value": null,
       "date": null,
-      "error": "fetch failed",
+      "error": "HTTP 429",
       "article_count": 0,
       "articles": []
     },
@@ -1171,7 +1171,7 @@
       "status": "failed",
       "value": null,
       "date": null,
-      "error": "fetch failed",
+      "error": "HTTP 429",
       "article_count": 0,
       "articles": []
     },
