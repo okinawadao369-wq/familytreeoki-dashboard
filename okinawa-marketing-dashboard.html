@@ -280,6 +280,61 @@ body{background:var(--bg);color:var(--text);font-family:'Noto Sans JP','Hiragino
 .as-of-banner{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:10px;color:var(--text2);background:#0f172a55;border:1px solid #1e293b;border-radius:6px;padding:6px 10px;margin:6px 0 14px 0}
 .as-of-banner b{color:var(--gold);font-weight:800}
 .kpi-asof{font-size:8px;color:var(--text2);margin-top:2px;font-weight:600}
+/* === エリア診断 印刷＋説明書 === */
+#axis-guide{display:none}
+@page{size:A4 portrait;margin:10mm}
+@media print{
+ body.pg,body.pg *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+ body.pg{--bg:#fff;--bg2:#fff;--card:#fff;--card2:#F4F7FB;--text:#1A2233;--text2:#4A5568;--gold:#8A5000;--blue:#1D5FC4;--green:#0A6B4B;--red:#B92B25;--purple:#6D3FD1;--teal:#0F766E;--orange:#A84A09;--pink:#A82773;--border:#B8C4D2;--accent:#1D5FC4;background:#fff!important;color:#1A2233;min-height:0}
+ body.pg #header{background:#fff!important;padding:0 0 8px}
+ body.pg #nav,body.pg #diag-share,body.pg .diag-form button[onclick*="runDiagnosis"]{display:none!important}
+ body.pg #t10{padding:0!important}
+ body.pg #t10 .panel,body.pg .diag-form,body.pg .diag-form>div{background:#fff!important}
+ body.pg .verdict-go{background:#E3F5EE!important}body.pg .verdict-conditional{background:#FDF3DC!important}body.pg .verdict-nogo{background:#FBE7E5!important}
+ body.pg #t10 [style^="color:#fde68a"],body.pg #t10 [style*=";color:#fde68a"],body.pg #t10 [style*="; color:#fde68a"],body.pg #t10 [style^="color: #fde68a"],body.pg #t10 [style*=";color: #fde68a"],body.pg #t10 [style*="; color: #fde68a"],body.pg #t10 [style^="color: rgb(253, 230, 138"],body.pg #t10 [style*=";color: rgb(253, 230, 138"],body.pg #t10 [style*="; color: rgb(253, 230, 138"],body.pg #t10 [style^="color:#fbbf24"],body.pg #t10 [style*=";color:#fbbf24"],body.pg #t10 [style*="; color:#fbbf24"],body.pg #t10 [style^="color: #fbbf24"],body.pg #t10 [style*=";color: #fbbf24"],body.pg #t10 [style*="; color: #fbbf24"],body.pg #t10 [style^="color: rgb(251, 191, 36"],body.pg #t10 [style*=";color: rgb(251, 191, 36"],body.pg #t10 [style*="; color: rgb(251, 191, 36"],body.pg #t10 [style^="color:#f59e0b"],body.pg #t10 [style*=";color:#f59e0b"],body.pg #t10 [style*="; color:#f59e0b"],body.pg #t10 [style^="color: #f59e0b"],body.pg #t10 [style*=";color: #f59e0b"],body.pg #t10 [style*="; color: #f59e0b"],body.pg #t10 [style^="color: rgb(245, 158, 11"],body.pg #t10 [style*=";color: rgb(245, 158, 11"],body.pg #t10 [style*="; color: rgb(245, 158, 11"],body.pg #t10 [style^="color:#fcd34d"],body.pg #t10 [style*=";color:#fcd34d"],body.pg #t10 [style*="; color:#fcd34d"],body.pg #t10 [style^="color: #fcd34d"],body.pg #t10 [style*=";color: #fcd34d"],body.pg #t10 [style*="; color: #fcd34d"],body.pg #t10 [style^="color: rgb(252, 211, 77"],body.pg #t10 [style*=";color: rgb(252, 211, 77"],body.pg #t10 [style*="; color: rgb(252, 211, 77"]{color:#8A5000!important}
+ body.pg #t10 [style^="color:#94a3b8"],body.pg #t10 [style*=";color:#94a3b8"],body.pg #t10 [style*="; color:#94a3b8"],body.pg #t10 [style^="color: #94a3b8"],body.pg #t10 [style*=";color: #94a3b8"],body.pg #t10 [style*="; color: #94a3b8"],body.pg #t10 [style^="color: rgb(148, 163, 184"],body.pg #t10 [style*=";color: rgb(148, 163, 184"],body.pg #t10 [style*="; color: rgb(148, 163, 184"],body.pg #t10 [style^="color:#64748b"],body.pg #t10 [style*=";color:#64748b"],body.pg #t10 [style*="; color:#64748b"],body.pg #t10 [style^="color: #64748b"],body.pg #t10 [style*=";color: #64748b"],body.pg #t10 [style*="; color: #64748b"],body.pg #t10 [style^="color: rgb(100, 116, 139"],body.pg #t10 [style*=";color: rgb(100, 116, 139"],body.pg #t10 [style*="; color: rgb(100, 116, 139"],body.pg #t10 [style^="color:#cbd5e1"],body.pg #t10 [style*=";color:#cbd5e1"],body.pg #t10 [style*="; color:#cbd5e1"],body.pg #t10 [style^="color: #cbd5e1"],body.pg #t10 [style*=";color: #cbd5e1"],body.pg #t10 [style*="; color: #cbd5e1"],body.pg #t10 [style^="color: rgb(203, 213, 225"],body.pg #t10 [style*=";color: rgb(203, 213, 225"],body.pg #t10 [style*="; color: rgb(203, 213, 225"],body.pg #t10 [style^="color:#e2e8f0"],body.pg #t10 [style*=";color:#e2e8f0"],body.pg #t10 [style*="; color:#e2e8f0"],body.pg #t10 [style^="color: #e2e8f0"],body.pg #t10 [style*=";color: #e2e8f0"],body.pg #t10 [style*="; color: #e2e8f0"],body.pg #t10 [style^="color: rgb(226, 232, 240"],body.pg #t10 [style*=";color: rgb(226, 232, 240"],body.pg #t10 [style*="; color: rgb(226, 232, 240"]{color:#4A5568!important}
+ body.pg #t10 [style^="color:#a78bfa"],body.pg #t10 [style*=";color:#a78bfa"],body.pg #t10 [style*="; color:#a78bfa"],body.pg #t10 [style^="color: #a78bfa"],body.pg #t10 [style*=";color: #a78bfa"],body.pg #t10 [style*="; color: #a78bfa"],body.pg #t10 [style^="color: rgb(167, 139, 250"],body.pg #t10 [style*=";color: rgb(167, 139, 250"],body.pg #t10 [style*="; color: rgb(167, 139, 250"],body.pg #t10 [style^="color:#8b5cf6"],body.pg #t10 [style*=";color:#8b5cf6"],body.pg #t10 [style*="; color:#8b5cf6"],body.pg #t10 [style^="color: #8b5cf6"],body.pg #t10 [style*=";color: #8b5cf6"],body.pg #t10 [style*="; color: #8b5cf6"],body.pg #t10 [style^="color: rgb(139, 92, 246"],body.pg #t10 [style*=";color: rgb(139, 92, 246"],body.pg #t10 [style*="; color: rgb(139, 92, 246"],body.pg #t10 [style^="color:#c4b5fd"],body.pg #t10 [style*=";color:#c4b5fd"],body.pg #t10 [style*="; color:#c4b5fd"],body.pg #t10 [style^="color: #c4b5fd"],body.pg #t10 [style*=";color: #c4b5fd"],body.pg #t10 [style*="; color: #c4b5fd"],body.pg #t10 [style^="color: rgb(196, 181, 253"],body.pg #t10 [style*=";color: rgb(196, 181, 253"],body.pg #t10 [style*="; color: rgb(196, 181, 253"]{color:#6D3FD1!important}
+ body.pg #t10 [style^="color:#ef4444"],body.pg #t10 [style*=";color:#ef4444"],body.pg #t10 [style*="; color:#ef4444"],body.pg #t10 [style^="color: #ef4444"],body.pg #t10 [style*=";color: #ef4444"],body.pg #t10 [style*="; color: #ef4444"],body.pg #t10 [style^="color: rgb(239, 68, 68"],body.pg #t10 [style*=";color: rgb(239, 68, 68"],body.pg #t10 [style*="; color: rgb(239, 68, 68"],body.pg #t10 [style^="color:#f87171"],body.pg #t10 [style*=";color:#f87171"],body.pg #t10 [style*="; color:#f87171"],body.pg #t10 [style^="color: #f87171"],body.pg #t10 [style*=";color: #f87171"],body.pg #t10 [style*="; color: #f87171"],body.pg #t10 [style^="color: rgb(248, 113, 113"],body.pg #t10 [style*=";color: rgb(248, 113, 113"],body.pg #t10 [style*="; color: rgb(248, 113, 113"],body.pg #t10 [style^="color:#fca5a5"],body.pg #t10 [style*=";color:#fca5a5"],body.pg #t10 [style*="; color:#fca5a5"],body.pg #t10 [style^="color: #fca5a5"],body.pg #t10 [style*=";color: #fca5a5"],body.pg #t10 [style*="; color: #fca5a5"],body.pg #t10 [style^="color: rgb(252, 165, 165"],body.pg #t10 [style*=";color: rgb(252, 165, 165"],body.pg #t10 [style*="; color: rgb(252, 165, 165"]{color:#B92B25!important}
+ body.pg #t10 [style^="color:#10b981"],body.pg #t10 [style*=";color:#10b981"],body.pg #t10 [style*="; color:#10b981"],body.pg #t10 [style^="color: #10b981"],body.pg #t10 [style*=";color: #10b981"],body.pg #t10 [style*="; color: #10b981"],body.pg #t10 [style^="color: rgb(16, 185, 129"],body.pg #t10 [style*=";color: rgb(16, 185, 129"],body.pg #t10 [style*="; color: rgb(16, 185, 129"],body.pg #t10 [style^="color:#6ee7b7"],body.pg #t10 [style*=";color:#6ee7b7"],body.pg #t10 [style*="; color:#6ee7b7"],body.pg #t10 [style^="color: #6ee7b7"],body.pg #t10 [style*=";color: #6ee7b7"],body.pg #t10 [style*="; color: #6ee7b7"],body.pg #t10 [style^="color: rgb(110, 231, 183"],body.pg #t10 [style*=";color: rgb(110, 231, 183"],body.pg #t10 [style*="; color: rgb(110, 231, 183"],body.pg #t10 [style^="color:#34d399"],body.pg #t10 [style*=";color:#34d399"],body.pg #t10 [style*="; color:#34d399"],body.pg #t10 [style^="color: #34d399"],body.pg #t10 [style*=";color: #34d399"],body.pg #t10 [style*="; color: #34d399"],body.pg #t10 [style^="color: rgb(52, 211, 153"],body.pg #t10 [style*=";color: rgb(52, 211, 153"],body.pg #t10 [style*="; color: rgb(52, 211, 153"],body.pg #t10 [style^="color:#86efac"],body.pg #t10 [style*=";color:#86efac"],body.pg #t10 [style*="; color:#86efac"],body.pg #t10 [style^="color: #86efac"],body.pg #t10 [style*=";color: #86efac"],body.pg #t10 [style*="; color: #86efac"],body.pg #t10 [style^="color: rgb(134, 239, 172"],body.pg #t10 [style*=";color: rgb(134, 239, 172"],body.pg #t10 [style*="; color: rgb(134, 239, 172"],body.pg #t10 [style^="color:#14b8a6"],body.pg #t10 [style*=";color:#14b8a6"],body.pg #t10 [style*="; color:#14b8a6"],body.pg #t10 [style^="color: #14b8a6"],body.pg #t10 [style*=";color: #14b8a6"],body.pg #t10 [style*="; color: #14b8a6"],body.pg #t10 [style^="color: rgb(20, 184, 166"],body.pg #t10 [style*=";color: rgb(20, 184, 166"],body.pg #t10 [style*="; color: rgb(20, 184, 166"]{color:#0A6B4B!important}
+ body.pg #t10 [style^="color:#3b82f6"],body.pg #t10 [style*=";color:#3b82f6"],body.pg #t10 [style*="; color:#3b82f6"],body.pg #t10 [style^="color: #3b82f6"],body.pg #t10 [style*=";color: #3b82f6"],body.pg #t10 [style*="; color: #3b82f6"],body.pg #t10 [style^="color: rgb(59, 130, 246"],body.pg #t10 [style*=";color: rgb(59, 130, 246"],body.pg #t10 [style*="; color: rgb(59, 130, 246"],body.pg #t10 [style^="color:#60a5fa"],body.pg #t10 [style*=";color:#60a5fa"],body.pg #t10 [style*="; color:#60a5fa"],body.pg #t10 [style^="color: #60a5fa"],body.pg #t10 [style*=";color: #60a5fa"],body.pg #t10 [style*="; color: #60a5fa"],body.pg #t10 [style^="color: rgb(96, 165, 250"],body.pg #t10 [style*=";color: rgb(96, 165, 250"],body.pg #t10 [style*="; color: rgb(96, 165, 250"],body.pg #t10 [style^="color:#93c5fd"],body.pg #t10 [style*=";color:#93c5fd"],body.pg #t10 [style*="; color:#93c5fd"],body.pg #t10 [style^="color: #93c5fd"],body.pg #t10 [style*=";color: #93c5fd"],body.pg #t10 [style*="; color: #93c5fd"],body.pg #t10 [style^="color: rgb(147, 197, 253"],body.pg #t10 [style*=";color: rgb(147, 197, 253"],body.pg #t10 [style*="; color: rgb(147, 197, 253"]{color:#1D5FC4!important}
+ body.pg #t10 [style^="color:#ec4899"],body.pg #t10 [style*=";color:#ec4899"],body.pg #t10 [style*="; color:#ec4899"],body.pg #t10 [style^="color: #ec4899"],body.pg #t10 [style*=";color: #ec4899"],body.pg #t10 [style*="; color: #ec4899"],body.pg #t10 [style^="color: rgb(236, 72, 153"],body.pg #t10 [style*=";color: rgb(236, 72, 153"],body.pg #t10 [style*="; color: rgb(236, 72, 153"],body.pg #t10 [style^="color:#f9a8d4"],body.pg #t10 [style*=";color:#f9a8d4"],body.pg #t10 [style*="; color:#f9a8d4"],body.pg #t10 [style^="color: #f9a8d4"],body.pg #t10 [style*=";color: #f9a8d4"],body.pg #t10 [style*="; color: #f9a8d4"],body.pg #t10 [style^="color: rgb(249, 168, 212"],body.pg #t10 [style*=";color: rgb(249, 168, 212"],body.pg #t10 [style*="; color: rgb(249, 168, 212"]{color:#A82773!important}
+ body.pg #t10 [style^="color:#f97316"],body.pg #t10 [style*=";color:#f97316"],body.pg #t10 [style*="; color:#f97316"],body.pg #t10 [style^="color: #f97316"],body.pg #t10 [style*=";color: #f97316"],body.pg #t10 [style*="; color: #f97316"],body.pg #t10 [style^="color: rgb(249, 115, 22"],body.pg #t10 [style*=";color: rgb(249, 115, 22"],body.pg #t10 [style*="; color: rgb(249, 115, 22"],body.pg #t10 [style^="color:#fdba74"],body.pg #t10 [style*=";color:#fdba74"],body.pg #t10 [style*="; color:#fdba74"],body.pg #t10 [style^="color: #fdba74"],body.pg #t10 [style*=";color: #fdba74"],body.pg #t10 [style*="; color: #fdba74"],body.pg #t10 [style^="color: rgb(253, 186, 116"],body.pg #t10 [style*=";color: rgb(253, 186, 116"],body.pg #t10 [style*="; color: rgb(253, 186, 116"]{color:#A84A09!important}
+ body.pg .paradox-warn,body.pg .paradox-warn *,body.pg .paradox-ok,body.pg .paradox-ok *,body.pg .paradox-panel [class*="paradox-"][class*="warn"] *{color:#1A2233!important}
+ body.pg .paradox-panel,body.pg #mkt-district-panel{break-inside:avoid}
+ body.pg #diag-result canvas{max-width:100%!important}
+ body.pg .panel,body.pg .verdict-box,body.pg #diag-result tr,body.pg #diag-estat>div>div,body.pg #az10-detail{break-inside:avoid}
+ body.pg #diag-estat{break-inside:auto}
+ body.pg #axis-guide{display:block;zoom:1.05}
+}
+</style>
+<style id="axis-guide-css">
+#axis-guide{color:#1A2233;font-size:10pt;line-height:1.55}
+#axis-guide .gp{break-before:page;background:#fff}
+#axis-guide .gt{background:#102A4C;color:#fff;border-radius:6px;padding:4mm 6mm;margin-bottom:4mm}
+#axis-guide .gt b{font-size:19pt;display:block;line-height:1.35}
+#axis-guide h4{font-size:13pt;color:#102A4C;border-left:4px solid #214E7F;padding-left:8px;margin:4.5mm 0 2mm;line-height:1.3;break-after:avoid}
+#axis-guide h4 small{font-size:8.5pt;font-weight:400;color:#4A5568;margin-left:8px}
+#axis-guide p{margin:0}
+#axis-guide .gs{display:flex;gap:10px;align-items:center;background:#F1F5FA;border:1px solid #D5DDE7;border-radius:6px;padding:1.6mm 3mm;margin-bottom:1.6mm;break-inside:avoid}
+#axis-guide .gs>i{flex:none;width:20px;height:20px;border-radius:50%;background:#214E7F;color:#fff;font-style:normal;font-weight:700;text-align:center;line-height:20px}
+#axis-guide .gs b.t{color:#102A4C;font-size:11pt;display:block}
+#axis-guide .gb{display:flex;color:#fff;font-weight:700;text-align:center;line-height:20px;margin-bottom:2mm}
+#axis-guide .g3c{display:flex;gap:2.5mm}
+#axis-guide .g3c>div{flex:1;border:1px solid;border-radius:6px;padding:1.6mm 2.5mm;font-size:9.2pt}
+#axis-guide .g3c b{display:block;font-size:10.3pt}
+#axis-guide .gx{border:1px solid #3E8CC0;border-radius:6px;padding:2mm 3mm;font-size:9.6pt;break-inside:avoid}
+#axis-guide .gm td{padding:1.4mm 2mm;border-bottom:1px solid #4A5568;font-size:10pt;color:#1A2233}
+#axis-guide .gm td:nth-child(odd){font-weight:700;color:#102A4C;white-space:nowrap;border-bottom-color:transparent;width:1%}
+#axis-guide table{width:100%;border-collapse:collapse;margin:0}
+#axis-guide .gl th{background:#214E7F;color:#fff;text-align:left;font-size:9pt;padding:1.1mm 2mm}
+#axis-guide .gl td{font-size:9pt;line-height:1.45;padding:1mm 2mm;border-bottom:1px solid #D5DDE7;vertical-align:top;color:#1A2233;background:#fff}
+#axis-guide .gl tr:nth-child(odd) td{background:#F1F5FA}
+#axis-guide .gc{display:flex;gap:10px;align-items:center;border-bottom:1px solid #D5DDE7;padding:1.5mm 1mm;break-inside:avoid}
+#axis-guide .gc>i{flex:none;width:14px;height:14px;border:1.4px solid #214E7F}
+#axis-guide .gc b{display:block;color:#102A4C;font-size:10.8pt}
+#axis-guide ul{margin:0;padding-left:5mm}#axis-guide li{margin-bottom:1.1mm}
+#axis-guide .gn{font-size:8.5pt;color:#4A5568;margin-top:1.5mm}
+#axis-guide .gf{font-size:8pt;color:#4A5568;border-top:1px solid #D5DDE7;margin-top:3mm;padding-top:1mm;display:flex;justify-content:space-between}
 </style>
 </head>
 <body>
@@ -2232,6 +2287,7 @@ function runDiagnosis(){
 
 
   // === MKT_ADMIN district lookup ===
+  { const mk0=document.getElementById('mkt-district-panel'); if(mk0&&!district){ mk0.style.display='none'; mk0.innerHTML=''; } }
   if(typeof MKT_ADMIN !== 'undefined' && district){
     const mktRow = MKT_ADMIN.find(r=>r[1]===muni && (r[2]===district||r[2].includes(district)||district.includes(r[2])));
     const CI2={rank:0,city:1,dist:2,type:3,pop:4,tax:5,cs:6,ms:7,lf:8,mf:9,tf:10,pf:11,df:12,ff:13,biz:14,jdg:15,risk:16};
@@ -5222,9 +5278,9 @@ function initTab15() {
 // 改善C: エリア診断 シェア機能
 // ══════════════════════════════════════════════════════════
 function shareDiagResult() {
-  const muni = document.getElementById('d-muni')?.value || '未選択';
-  const biz = document.getElementById('d-biz')?.value || '未入力';
-  const score = document.getElementById('diag-total-score')?.textContent || '—';
+  const muni = window.AXIS_DIAG?.place || document.getElementById('d-muni')?.value || '未選択';
+  const biz = window.AXIS_DIAG?.biz || '未入力';
+  const score = window.AXIS_DIAG?.score || '—';
   const summary = document.getElementById('integrated-summary')?.innerText || '';
   const strategy = document.getElementById('strategy-list')?.innerText || '';
   const ymScore = document.getElementById('ym-diag-score-panel')?.innerText || '';
@@ -5250,35 +5306,91 @@ ${strategy}
   }).catch(()=>{ alert('コピーに失敗しました。テキストを選択して手動でコピーしてください。'); });
 }
 
+function axisGuidePrep() {
+  const t=document.getElementById('t10'), r=document.getElementById('diag-result');
+  const on=!!(t&&r&&t.classList.contains('active')&&!r.classList.contains('result-hidden'));
+  document.body.classList.toggle('pg',on);
+  if(!on) return;
+  try{ if(diagRadarChart){ axisRadarInk('#1A2233','#B8C4D2'); diagRadarChart.resize(330,250); } }catch(e){}
+  axisGuideFill();
+}
+function axisRadarInk(t,g) {
+  const o=diagRadarChart.options; o.scales.r.pointLabels.color=t; o.scales.r.ticks.color=t; o.scales.r.grid.color=g; o.scales.r.angleLines={color:g}; o.plugins.legend.labels.color=t; diagRadarChart.update('none');
+}
+function axisGuideFill() {
+  const s=window.AXIS_DIAG||{}, put=(i,v)=>{const e=document.getElementById(i);if(e)e.textContent=v||'—';};
+  put('ag-place',s.place);put('ag-biz',s.biz);put('ag-score',s.score);put('ag-top',s.top);put('ag-risk',s.risk);
+}
+/* 診断した時の条件を控える（あとで入力欄だけ変えても、説明書は印刷した結果と同じになる） */
+(function(){
+  const run=runDiagnosis;
+  window.runDiagnosis=function(){
+    const out=run.apply(this,arguments);
+    try{
+      const g=i=>document.getElementById(i), m=g('d-muni').value; if(!m) return out;
+      const n=parseInt(g('gauge-num').textContent,10), di=g('d-district').value.trim(), b=g('d-biz');
+      const top=document.querySelector('#verdict-basis h3 ~ div:nth-of-type(2) > div:nth-child(2) > div');
+      const pt=document.querySelector('#verdict-basis h3 ~ div:nth-of-type(2) > div:nth-child(3) > div');
+      const rk=[...g('risk-list').children].map(e=>{const x=e.querySelector('div,strong,b,span');return (x?x.textContent:'').trim();}).filter(Boolean);
+      window.AXIS_DIAG={muni:m,verdict:g('verdict-title').textContent,place:m+(di?' '+di:''),biz:b.options[b.selectedIndex].text,n,score:n+'点（'+(n>=75?'緑 GO':n>=55?'黄 条件つき':'赤 NO GO')+'）',
+        top:top?top.textContent.trim()+' '+(pt?pt.textContent.trim():''):'',risk:rk.length?rk.join('、'):'65点未満の項目はありません。確認表は必ず行ってください'};
+    }catch(e){ console.warn('guide',e); }
+    return out;
+  };
+})();
+window.addEventListener('beforeprint',axisGuidePrep);
+window.addEventListener('afterprint',()=>{ try{ if(diagRadarChart&&document.body.classList.contains('pg')){ axisRadarInk('#94a3b8','#2d3748'); diagRadarChart.resize(); } document.body.classList.remove('pg'); }catch(e){} });
 function printDiagResult() {
+  axisGuidePrep();
   window.print();
 }
 
 function downloadDiagCard() {
-  const muni = document.getElementById('d-muni')?.value || '未選択';
-  const biz = document.getElementById('d-biz')?.value || '未入力';
-  const score = document.getElementById('diag-total-score')?.textContent || '—';
+  const s = window.AXIS_DIAG;
+  if(!s){ alert('先にエリア診断を実行してください'); return; }
+  axisGuideFill();
+  const muni = s.muni;
+  const biz = s.biz;
+  const score = s.n, col = s.n>=75?'#0B7A55':s.n>=55?'#955800':'#C0322B';
+  const pick = id => document.getElementById(id)?.innerHTML || '';
   const summary = document.getElementById('integrated-summary')?.innerHTML || '<p>診断を実行してください</p>';
   const strategy = document.getElementById('strategy-list')?.innerHTML || '';
   const date = new Date().toLocaleDateString('ja-JP');
+  const guide = document.getElementById('axis-guide').innerHTML, gcss = document.getElementById('axis-guide-css').textContent;
   const card = `<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
 <title>エリア診断レポート - ${muni}</title>
-<style>body{font-family:'Hiragino Sans',sans-serif;background:#0f1117;color:#e2e8f0;margin:0;padding:20px}
-.card{max-width:800px;margin:0 auto;background:#1a1f2e;border-radius:12px;padding:24px;border:1px solid #6366f133}
-.header{background:linear-gradient(135deg,#6366f1,#10b981);padding:16px;border-radius:8px;margin-bottom:20px}
-h1{margin:0;font-size:20px;color:#fff} .sub{color:#ffffffcc;font-size:12px;margin-top:4px}
-.score{font-size:48px;font-weight:900;color:#10b981;text-align:center;padding:16px}
-.section{margin:16px 0;padding:12px;background:#ffffff08;border-radius:8px}
-.section h3{margin:0 0 8px;font-size:13px;color:#a78bfa}
-.footer{text-align:center;font-size:10px;color:#666;margin-top:20px}
-</style></head><body>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>:root{--bg:#fff;--card:#fff;--card2:#F4F7FB;--text:#1A2233;--text2:#4A5568;--gold:#8A5000;--blue:#1D5FC4;--green:#0A6B4B;--red:#B92B25;--purple:#6D3FD1;--border:#B8C4D2}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif;background:#fff;color:#1A2233;margin:0;padding:16px;font-size:13px;line-height:1.6}
+.card{max-width:800px;margin:0 auto}
+.header{background:#102A4C;padding:16px;border-radius:8px;margin-bottom:14px}
+h1{margin:0;font-size:20px;color:#fff}.sub{color:#fff;font-size:12px;margin-top:4px}
+.score{font-size:44px;font-weight:900;text-align:center;padding:8px}.score small{display:block;font-size:14px}
+.section{margin:12px 0;padding:12px;border:1px solid #B8C4D2;border-radius:8px;break-inside:avoid}
+.section h3{margin:0 0 8px;font-size:13px;color:#102A4C}.risk-item,.strength-item{border-left:3px solid #B8C4D2;padding:4px 10px;margin-bottom:6px}
+.card [style^="color:#fde68a"],.card [style*=";color:#fde68a"],.card [style*="; color:#fde68a"],.card [style^="color: #fde68a"],.card [style*=";color: #fde68a"],.card [style*="; color: #fde68a"],.card [style^="color: rgb(253, 230, 138"],.card [style*=";color: rgb(253, 230, 138"],.card [style*="; color: rgb(253, 230, 138"],.card [style^="color:#fbbf24"],.card [style*=";color:#fbbf24"],.card [style*="; color:#fbbf24"],.card [style^="color: #fbbf24"],.card [style*=";color: #fbbf24"],.card [style*="; color: #fbbf24"],.card [style^="color: rgb(251, 191, 36"],.card [style*=";color: rgb(251, 191, 36"],.card [style*="; color: rgb(251, 191, 36"],.card [style^="color:#f59e0b"],.card [style*=";color:#f59e0b"],.card [style*="; color:#f59e0b"],.card [style^="color: #f59e0b"],.card [style*=";color: #f59e0b"],.card [style*="; color: #f59e0b"],.card [style^="color: rgb(245, 158, 11"],.card [style*=";color: rgb(245, 158, 11"],.card [style*="; color: rgb(245, 158, 11"],.card [style^="color:#fcd34d"],.card [style*=";color:#fcd34d"],.card [style*="; color:#fcd34d"],.card [style^="color: #fcd34d"],.card [style*=";color: #fcd34d"],.card [style*="; color: #fcd34d"],.card [style^="color: rgb(252, 211, 77"],.card [style*=";color: rgb(252, 211, 77"],.card [style*="; color: rgb(252, 211, 77"]{color:#8A5000!important}
+ .card [style^="color:#94a3b8"],.card [style*=";color:#94a3b8"],.card [style*="; color:#94a3b8"],.card [style^="color: #94a3b8"],.card [style*=";color: #94a3b8"],.card [style*="; color: #94a3b8"],.card [style^="color: rgb(148, 163, 184"],.card [style*=";color: rgb(148, 163, 184"],.card [style*="; color: rgb(148, 163, 184"],.card [style^="color:#64748b"],.card [style*=";color:#64748b"],.card [style*="; color:#64748b"],.card [style^="color: #64748b"],.card [style*=";color: #64748b"],.card [style*="; color: #64748b"],.card [style^="color: rgb(100, 116, 139"],.card [style*=";color: rgb(100, 116, 139"],.card [style*="; color: rgb(100, 116, 139"],.card [style^="color:#cbd5e1"],.card [style*=";color:#cbd5e1"],.card [style*="; color:#cbd5e1"],.card [style^="color: #cbd5e1"],.card [style*=";color: #cbd5e1"],.card [style*="; color: #cbd5e1"],.card [style^="color: rgb(203, 213, 225"],.card [style*=";color: rgb(203, 213, 225"],.card [style*="; color: rgb(203, 213, 225"],.card [style^="color:#e2e8f0"],.card [style*=";color:#e2e8f0"],.card [style*="; color:#e2e8f0"],.card [style^="color: #e2e8f0"],.card [style*=";color: #e2e8f0"],.card [style*="; color: #e2e8f0"],.card [style^="color: rgb(226, 232, 240"],.card [style*=";color: rgb(226, 232, 240"],.card [style*="; color: rgb(226, 232, 240"]{color:#4A5568!important}
+ .card [style^="color:#a78bfa"],.card [style*=";color:#a78bfa"],.card [style*="; color:#a78bfa"],.card [style^="color: #a78bfa"],.card [style*=";color: #a78bfa"],.card [style*="; color: #a78bfa"],.card [style^="color: rgb(167, 139, 250"],.card [style*=";color: rgb(167, 139, 250"],.card [style*="; color: rgb(167, 139, 250"],.card [style^="color:#8b5cf6"],.card [style*=";color:#8b5cf6"],.card [style*="; color:#8b5cf6"],.card [style^="color: #8b5cf6"],.card [style*=";color: #8b5cf6"],.card [style*="; color: #8b5cf6"],.card [style^="color: rgb(139, 92, 246"],.card [style*=";color: rgb(139, 92, 246"],.card [style*="; color: rgb(139, 92, 246"],.card [style^="color:#c4b5fd"],.card [style*=";color:#c4b5fd"],.card [style*="; color:#c4b5fd"],.card [style^="color: #c4b5fd"],.card [style*=";color: #c4b5fd"],.card [style*="; color: #c4b5fd"],.card [style^="color: rgb(196, 181, 253"],.card [style*=";color: rgb(196, 181, 253"],.card [style*="; color: rgb(196, 181, 253"]{color:#6D3FD1!important}
+ .card [style^="color:#ef4444"],.card [style*=";color:#ef4444"],.card [style*="; color:#ef4444"],.card [style^="color: #ef4444"],.card [style*=";color: #ef4444"],.card [style*="; color: #ef4444"],.card [style^="color: rgb(239, 68, 68"],.card [style*=";color: rgb(239, 68, 68"],.card [style*="; color: rgb(239, 68, 68"],.card [style^="color:#f87171"],.card [style*=";color:#f87171"],.card [style*="; color:#f87171"],.card [style^="color: #f87171"],.card [style*=";color: #f87171"],.card [style*="; color: #f87171"],.card [style^="color: rgb(248, 113, 113"],.card [style*=";color: rgb(248, 113, 113"],.card [style*="; color: rgb(248, 113, 113"],.card [style^="color:#fca5a5"],.card [style*=";color:#fca5a5"],.card [style*="; color:#fca5a5"],.card [style^="color: #fca5a5"],.card [style*=";color: #fca5a5"],.card [style*="; color: #fca5a5"],.card [style^="color: rgb(252, 165, 165"],.card [style*=";color: rgb(252, 165, 165"],.card [style*="; color: rgb(252, 165, 165"]{color:#B92B25!important}
+ .card [style^="color:#10b981"],.card [style*=";color:#10b981"],.card [style*="; color:#10b981"],.card [style^="color: #10b981"],.card [style*=";color: #10b981"],.card [style*="; color: #10b981"],.card [style^="color: rgb(16, 185, 129"],.card [style*=";color: rgb(16, 185, 129"],.card [style*="; color: rgb(16, 185, 129"],.card [style^="color:#6ee7b7"],.card [style*=";color:#6ee7b7"],.card [style*="; color:#6ee7b7"],.card [style^="color: #6ee7b7"],.card [style*=";color: #6ee7b7"],.card [style*="; color: #6ee7b7"],.card [style^="color: rgb(110, 231, 183"],.card [style*=";color: rgb(110, 231, 183"],.card [style*="; color: rgb(110, 231, 183"],.card [style^="color:#34d399"],.card [style*=";color:#34d399"],.card [style*="; color:#34d399"],.card [style^="color: #34d399"],.card [style*=";color: #34d399"],.card [style*="; color: #34d399"],.card [style^="color: rgb(52, 211, 153"],.card [style*=";color: rgb(52, 211, 153"],.card [style*="; color: rgb(52, 211, 153"],.card [style^="color:#86efac"],.card [style*=";color:#86efac"],.card [style*="; color:#86efac"],.card [style^="color: #86efac"],.card [style*=";color: #86efac"],.card [style*="; color: #86efac"],.card [style^="color: rgb(134, 239, 172"],.card [style*=";color: rgb(134, 239, 172"],.card [style*="; color: rgb(134, 239, 172"],.card [style^="color:#14b8a6"],.card [style*=";color:#14b8a6"],.card [style*="; color:#14b8a6"],.card [style^="color: #14b8a6"],.card [style*=";color: #14b8a6"],.card [style*="; color: #14b8a6"],.card [style^="color: rgb(20, 184, 166"],.card [style*=";color: rgb(20, 184, 166"],.card [style*="; color: rgb(20, 184, 166"]{color:#0A6B4B!important}
+ .card [style^="color:#3b82f6"],.card [style*=";color:#3b82f6"],.card [style*="; color:#3b82f6"],.card [style^="color: #3b82f6"],.card [style*=";color: #3b82f6"],.card [style*="; color: #3b82f6"],.card [style^="color: rgb(59, 130, 246"],.card [style*=";color: rgb(59, 130, 246"],.card [style*="; color: rgb(59, 130, 246"],.card [style^="color:#60a5fa"],.card [style*=";color:#60a5fa"],.card [style*="; color:#60a5fa"],.card [style^="color: #60a5fa"],.card [style*=";color: #60a5fa"],.card [style*="; color: #60a5fa"],.card [style^="color: rgb(96, 165, 250"],.card [style*=";color: rgb(96, 165, 250"],.card [style*="; color: rgb(96, 165, 250"],.card [style^="color:#93c5fd"],.card [style*=";color:#93c5fd"],.card [style*="; color:#93c5fd"],.card [style^="color: #93c5fd"],.card [style*=";color: #93c5fd"],.card [style*="; color: #93c5fd"],.card [style^="color: rgb(147, 197, 253"],.card [style*=";color: rgb(147, 197, 253"],.card [style*="; color: rgb(147, 197, 253"]{color:#1D5FC4!important}
+ .card [style^="color:#ec4899"],.card [style*=";color:#ec4899"],.card [style*="; color:#ec4899"],.card [style^="color: #ec4899"],.card [style*=";color: #ec4899"],.card [style*="; color: #ec4899"],.card [style^="color: rgb(236, 72, 153"],.card [style*=";color: rgb(236, 72, 153"],.card [style*="; color: rgb(236, 72, 153"],.card [style^="color:#f9a8d4"],.card [style*=";color:#f9a8d4"],.card [style*="; color:#f9a8d4"],.card [style^="color: #f9a8d4"],.card [style*=";color: #f9a8d4"],.card [style*="; color: #f9a8d4"],.card [style^="color: rgb(249, 168, 212"],.card [style*=";color: rgb(249, 168, 212"],.card [style*="; color: rgb(249, 168, 212"]{color:#A82773!important}
+ .card [style^="color:#f97316"],.card [style*=";color:#f97316"],.card [style*="; color:#f97316"],.card [style^="color: #f97316"],.card [style*=";color: #f97316"],.card [style*="; color: #f97316"],.card [style^="color: rgb(249, 115, 22"],.card [style*=";color: rgb(249, 115, 22"],.card [style*="; color: rgb(249, 115, 22"],.card [style^="color:#fdba74"],.card [style*=";color:#fdba74"],.card [style*="; color:#fdba74"],.card [style^="color: #fdba74"],.card [style*=";color: #fdba74"],.card [style*="; color: #fdba74"],.card [style^="color: rgb(253, 186, 116"],.card [style*=";color: rgb(253, 186, 116"],.card [style*="; color: rgb(253, 186, 116"]{color:#A84A09!important}
+#axis-guide .gp{margin-top:28px}
+@media(max-width:600px){#axis-guide .g3c{flex-direction:column}#axis-guide .gm td{display:block;width:auto!important}}
+@page{size:A4 portrait;margin:10mm}@media print{body{padding:0}#axis-guide .gp{margin-top:0}}
+${gcss}</style></head><body>
 <div class="card">
   <div class="header"><h1>🏙️ ${muni} エリア診断レポート</h1>
-    <div class="sub">業種: ${biz} ｜ 生成日: ${date}</div></div>
-  <div class="score">${score}点</div>
+    <div class="sub">場所: ${s.place} ｜ 業種: ${biz} ｜ 作成日: ${date}</div></div>
+  <div class="score" style="color:${col}">${score}点<small>${s.verdict}</small></div>
+  <div class="section"><h3>✅ 強み・好条件</h3>${pick('strength-list')}</div>
+  <div class="section"><h3>⚠️ リスク・課題</h3>${pick('risk-list')}</div>
   <div class="section"><h3>📊 統合サマリー</h3>${summary}</div>
   <div class="section"><h3>📋 マーケティング戦略提言</h3>${strategy}</div>
   <div class="footer">沖縄エリアマーケティングダッシュボード v2.9 — 合同会社koya</div>
+  <div id="axis-guide">${guide}</div>
 </div>
 </body></html>`;
   const blob = new Blob([card],{type:'text/html;charset=utf-8'});
@@ -5945,13 +6057,42 @@ function toggleCheck(stateKey, id, biz, area) {
       <div id="integrated-summary"></div>
     </div>
     <!-- シェア機能 -->
-    <div style="text-align:center;margin-top:14px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+    <div id="diag-share" style="text-align:center;margin-top:14px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
       <button onclick="shareDiagResult()" style="background:linear-gradient(135deg,#1D9E75,#0F6E56);color:#fff;border:none;border-radius:8px;padding:10px 20px;font-size:11px;font-weight:700;cursor:pointer">📋 診断結果をコピー（テキスト）</button>
-      <button onclick="printDiagResult()" style="background:linear-gradient(135deg,#3b82f6,#1d4ed8);color:#fff;border:none;border-radius:8px;padding:10px 20px;font-size:11px;font-weight:700;cursor:pointer">🖨️ 印刷・PDF出力</button>
+      <button onclick="printDiagResult()" style="background:linear-gradient(135deg,#3b82f6,#1d4ed8);color:#fff;border:none;border-radius:8px;padding:10px 20px;font-size:11px;font-weight:700;cursor:pointer">🖨️ 印刷・PDF出力（説明書つき）</button>
       <button onclick="downloadDiagCard()" style="background:linear-gradient(135deg,#f59e0b,#b45309);color:#000;border:none;border-radius:8px;padding:10px 20px;font-size:11px;font-weight:700;cursor:pointer">💾 HTMLカード保存</button>
+      <div style="flex-basis:100%;font-size:10px;color:var(--text2)">「印刷・PDF出力」と「HTMLカード保存」には、診断結果の後ろに説明書（3ページ）が付きます。</div>
     </div>
 
   </div>
+<!-- エリア診断の説明書（印刷のときだけ出る） -->
+<div id="axis-guide">
+<section class="gp"><div class="gt"><b>エリア診断の読み方</b>前のページまでの診断結果と一緒にお読みください。まずこの1ページだけで大丈夫です。</div>
+<p>エリア診断は、「<b>この場所で、この商売は合いそうか</b>」を100点満点で見る道具です。お店を出すかどうかを決める前に、<b>何を確かめればよいか</b>を見つけるために使います。売上や成功を約束するものではありません。</p>
+<h4>今回の結果</h4><table class="gm"><tr><td>場所</td><td id="ag-place"></td><td>業種</td><td id="ag-biz"></td></tr><tr><td>点数と色</td><td id="ag-score"></td><td>いちばん効いた理由</td><td id="ag-top"></td></tr><tr><td>先に手を打つこと</td><td colspan="3" id="ag-risk"></td></tr></table>
+<h4>30秒で読む 3つの順番</h4>
+<div class="gs"><i>1</i><div><b class="t">「判定」を見る</b>緑・黄・赤のどれかを確かめます。点数は「総合適合スコア」の丸い目盛りに出ています。</div></div>
+<div class="gs"><i>2</i><div><b class="t">「上位3指標」を見る</b>なぜその点になったかが分かります。点数を大きく動かした順です。マイナスが付いた項目は、点を下げた理由です。</div></div>
+<div class="gs"><i>3</i><div><b class="t">「リスク・課題」を見る</b>出店の前に手を打つことが書かれています。<b>点数が高いときも、ここは必ず読んでください。</b></div></div>
+<h4>点数の目安</h4>
+<div class="gb"><span style="width:55%;background:#C0322B">0〜54点</span><span style="width:20%;background:#B87503">55〜74点</span><span style="width:25%;background:#0B7A55">75〜100点</span></div>
+<div class="g3c"><div style="border-color:#C0322B;background:#FBE7E5"><b style="color:#C0322B">赤 NO GO</b><b>今の条件では見直し</b>「推奨代替エリア」を見て、場所か業種を変えてもう一度診断します。</div><div style="border-color:#B87503;background:#FDF3DC"><b style="color:#8F5A00">黄 CONDITIONAL GO</b><b>条件つきで進める</b>「リスク・課題」に手を打てば候補になります。説明書3ページの確認表へ。</div><div style="border-color:#0B7A55;background:#E3F5EE"><b style="color:#0B7A55">緑 GO</b><b>相性がよい</b>候補に入れてよい場所です。契約の前に、現地と家賃を必ず確かめます。</div></div>
+<h4>例で読んでみる<small>沖縄市 × 飲食業（カジュアル）、県外からの新規出店、国道沿い、300万円まで</small></h4>
+<div class="gx"><b>70点（黄）</b>　点を上げた理由は、交通量・道路 +22.5点、経済規模 +14.0点、コミュニティ結束 +8.5点。気をつけることは、消費者心理 60点とコミュニティ結束 57点です。「<b>場所の力はある。課題は地域とのつながり</b>」と読みます。同じ条件で「地元ルーツあり」を選ぶと88点（緑）に変わります。</div><div class="gf"><span>合同会社koya ｜ エリア診断の読み方</span><span>説明書 1 / 3</span></div></section>
+<section class="gp"><h4 style="margin-top:0">どこに何が書いてあるか<small>診断結果の上から順番です</small></h4><table class="gl"><thead><tr><th style="width:32%">欄の名前</th><th style="width:58%">分かること・見方</th><th style="width:10%">点数</th></tr></thead><tbody><tr><td>判定／上位3指標</td><td>結論と、その理由。</td><td><b>入る</b></td></tr><tr><td>市町村の基礎統計・同業の密度・最新の人口</td><td>人口、年齢、所得、同業の店の多さ。「県」の数字と比べて、多いか少ないかを見ます。</td><td>参考</td></tr><tr><td>字ごとの結びつき</td><td>字（あざ）ごとの、地域のつながりの強さ。下の説明を見てください。</td><td>参考</td></tr><tr><td>土地・物件コスト</td><td>実際の取引から出した真ん中の値段。相場の目安です。件数が少ないほど、あてになりにくくなります。</td><td>参考</td></tr><tr><td>立地条件ガイド</td><td>業種に合う用途地域、前の道の幅、駐車場の目安。</td><td>参考</td></tr><tr><td>地形・災害リスク</td><td>標高など。ハザードマップも必ず見ます。</td><td>参考</td></tr><tr><td>コミュニティパラドックス影響分析</td><td>地域とのなじみやすさ。プラスなら追い風、マイナスなら信頼づくりが先です。</td><td><b>入る</b></td></tr><tr><td>8次元スコア（八角形の図）</td><td>外に広いほど強い項目。灰色の点線（沖縄平均の目安）より内側が弱い所です。</td><td><b>入る</b></td></tr><tr><td>行政区MKTデータ（字の名前を入れたときだけ）</td><td>その字の人口や客層の合いやすさ。「適合判定」は字の全般的な評価で、今回の業種の判定ではありません。</td><td>参考</td></tr><tr><td>強み／リスク・課題</td><td>強みは72点以上、リスクは65点未満の項目を、3つまで出します。</td><td>説明</td></tr><tr><td>推奨代替エリア TOP5<br>（緑のときは「周辺競合・補完エリア」）</td><td>ほかに合いそうな市町村。点は簡単な計算なので、選んだら必ず診断し直します。</td><td>説明</td></tr><tr><td>マーケティング戦略提言</td><td>出店の前から12か月までにすること。</td><td>説明</td></tr><tr><td>ユイマール変数</td><td>親族、続けた年数、店の引き継ぎ、モアイ参加から見た、地元とのつながり。0は「まだこれから」の意味です。</td><td>参考</td></tr><tr><td>GDP×同調圧力・行政区GDP・統合サマリー</td><td>地域の経済の大きさと、外から入る難しさのまとめ。金額は大まかな推計なので、事業計画には使いません。</td><td>参考</td></tr></tbody></table>
+<p class="gn">「入る」＝総合点の計算に使う　「参考」＝総合点には使わない　「説明」＝点数から作った文章や一覧</p>
+<h4>字ごとの結びつきの読み方<small>字を選ぶと4つの数字が出ます</small></h4><table class="gl"><thead><tr><th style="width:23%">数字</th><th style="width:42%">意味</th><th style="width:35%">見方</th></tr></thead><tbody><tr><td>結びつき</td><td>長く住む人や持ち家などから見た、地域のつながりの強さ</td><td>高いほど、あいさつと信頼が大切</td></tr><tr><td>見た目の入りやすさ</td><td>店や宿の多さ、国道の近さ</td><td>高いほど、外の人が入りやすく見える</td></tr><tr><td>ずれ（パラドックス）</td><td>入りやすそうに見えて、実は地域のつながりが強い度合い</td><td>50以上は要注意</td></tr><tr><td>通りやすさ</td><td>いまのつながり方で、話が進みやすいか</td><td>80以上 進めやすい／60〜79 ひと手間／59以下 先につながりを</td></tr></tbody></table>
+<div class="gx" style="margin-top:3mm;background:#F1F5FA"><b>例：沖縄市 胡屋二丁目</b>　結びつき62、見た目88。店が多く入りやすそうですが、契約と届け出だけでは通りやすさは38です。区長に相談して順路を聞くと（入り込み50）、88まで上がる計算です。<b>先にあいさつ、次に契約</b>と読みます。</div><div class="gf"><span>合同会社koya ｜ エリア診断の読み方</span><span>説明書 2 / 3</span></div></section>
+<section class="gp"><h4 style="margin-top:0">診断のあとにすること<small>できたら四角に印を付けてください</small></h4><div class="gc"><i></i><div><b>現地を歩く</b>平日と休日、昼と夜の4回。人と車の流れ、駐車場、となりの店を見ます。</div></div><div class="gc"><i></i><div><b>地域にあいさつする</b>自治会や区長に、何をする店かを自分の言葉で伝え、地域の困りごとを聞きます。</div></div><div class="gc"><i></i><div><b>役所で確かめる</b>その土地で営業できるか（用途地域・建物の決まり）、必要な許可は何か。</div></div><div class="gc"><i></i><div><b>ハザードマップを見る</b>津波、洪水、高潮、土砂災害。</div></div><div class="gc"><i></i><div><b>家賃を計算する</b>家賃は売上の10%以内が目安。集まりそうな客数で足りるかを見ます。</div></div><div class="gc"><i></i><div><b>条件を変えて、もう一度診断する</b>場所、業種、道路、進め方を1つずつ変え、点がどう動くかを比べます。</div></div>
+<h4>まちがえやすいところ</h4><ul>
+<li><b>点数は「成功する確率」ではありません。</b>70点は、7割成功するという意味ではなく、相性の目安です。</li>
+<li><b>1〜2点の差は気にしません。</b>74点と75点は色が違っても、ほぼ同じです。色より理由を読みます。</li>
+<li><b>予算を大きくすると、点が上がります。</b>説明書1ページの例では、300万円までは70点、300〜1,000万円は75点です。場所が良くなったのではありません。比べるときは、予算をそろえてください。</li>
+<li><b>総合点は市町村ごとの点数です。</b>字の名前を入れても、総合点は変わりません。字の違いは「字ごとの結びつき」と現地で見ます。</li>
+<li><b>ユイマールの4つの質問も、総合点は変えません。</b>つながりの深さは「ユイマール変数」の欄に出ます。</li></ul>
+<h4>数字の確かさ</h4><table class="gl"><thead><tr><th style="width:24%">種類</th><th style="width:42%">中身</th><th style="width:34%">使い方</th></tr></thead><tbody><tr><td>公的な統計</td><td>人口、年齢、所得、事業所数、土地の取引価格（国・県の公表値をもとに集計）</td><td>事実として使えます。調べた年は欄の中にあります</td></tr><tr><td>koyaの独自の点数</td><td>総合点、8次元、結びつき、ユイマール、同調圧力など</td><td>目安です。考えるきっかけに使います</td></tr><tr><td>字の型（開放・混在・地域）</td><td>統計からの推定。現地を知る人の見立てと合うのは約72%</td><td>4つに1つほどは外れます。必ず現地で確かめます</td></tr></tbody></table>
+<p class="gn">最後に決めるのは、点数ではなく、現地で見て聞いたことです。この資料は判断の参考で、法律・税金・投資の助言ではありません。契約の前に、役所や専門家にご確認ください。<br>もとの資料：総務省 e-Stat・令和7年国勢調査、沖縄県「推計人口」、国土交通省「不動産情報ライブラリ」、国土地理院。店・宿泊の位置は © OpenStreetMap contributors。</p><div class="gf"><span>合同会社koya ｜ エリア診断の読み方</span><span>説明書 3 / 3</span></div></section>
+</div>
 </div>
 
 
